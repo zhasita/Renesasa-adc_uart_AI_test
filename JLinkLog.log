@@ -1,0 +1,213 @@
+T2344 000:000.296   SEGGER J-Link V8.74 Log File
+T2344 000:000.376   DLL Compiled: Sep 30 2025 12:11:23
+T2344 000:000.379   Logging started @ 2026-01-16 14:12
+T2344 000:000.383   Process: C:\Users\Administrator\.eclipse\com.renesas.platform_403284896\DebugComp\RA\e2-server-gdb.exe
+T2344 000:000.389 - 0.386ms 
+T2344 000:000.397 JLINK_GetDLLVersion()
+T2344 000:000.400 - 0.004ms returns 87400
+T2344 000:001.796 JLINK_OpenEx(...)
+T2344 000:006.713   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+T2344 000:008.038   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+T2344 000:008.137   Decompressing FW timestamp took 89 us
+T2344 000:015.976   Hardware: V9.60
+T2344 000:015.984   S/N: 59600183
+T2344 000:015.988   OEM: SEGGER
+T2344 000:015.993   Feature(s): RDI, GDB, FlashDL, FlashBP, JFlash
+T2344 000:017.459   Bootloader: (FW returned invalid version)
+T2344 000:018.871   TELNET listener socket opened on port 19021
+T2344 000:018.967   WEBSRV WEBSRV_Init(): Starting webserver thread(s)
+T2344 000:019.044   WEBSRV Webserver running on local port 19080
+T2344 000:019.104   Looking for J-Link GUI Server exe at: C:\Users\Administrator\.eclipse\com.renesas.platform_403284896\DebugComp\RA\ARM\Segger_v8.74.0\JLinkGUIServer.exe
+T2344 000:019.149   Looking for J-Link GUI Server exe at: D:\JLinkGUIServer.exe
+T2344 000:019.157   Forking J-Link GUI Server: D:\JLinkGUIServer.exe
+T2344 000:032.050   J-Link GUI Server info: "J-Link GUI server V6.98e "
+T2344 000:032.103   J-Link GUI Server: Connection breakdown.
+T2344 000:032.161 - 30.362ms returns "O.K."
+T2344 000:032.234 JLINK_ExecCommand("ProjectFile=D:\Renesas\workspace\09_adc_uart/09_adc_uart.elf.jlink", ...). 
+T2344 000:045.020 - 12.789ms returns 0x00
+T2344 000:045.299 JLINK_ExecCommand("device=R7FA6M5BH", ...). 
+T2344 000:045.984   Flash bank @ 0x0100A100: SFL: Parsing sectorization info from ELF file
+T2344 000:045.993     FlashDevice.SectorInfo[0]: .SectorSize = 0x00000010, .SectorStartAddr = 0x00000000
+T2344 000:045.998   FlashBank @0x0100A100: Sectorization info from SFL ELF file ignored because sectorization override from DLL / XML file is active.
+T2344 000:046.322   Flash bank @ 0x60000000: SFL: Parsing sectorization info from ELF file
+T2344 000:046.335     FlashDevice.SectorInfo[0]: .SectorSize = 0x00010000, .SectorStartAddr = 0x00000000
+T2344 000:049.175   Device "R7FA6M5BH" selected.
+T2344 000:049.320 - 4.012ms returns 0x00
+T2344 000:049.332 JLINK_TIF_GetAvailable(...)
+T2344 000:049.873 - 0.540ms 
+T2344 000:049.886 JLINK_TIF_Select(JLINKARM_TIF_SWD)
+T2344 000:051.546 - 1.662ms returns 0x00
+T2344 000:051.553 JLINK_SetSpeed(4000)
+T2344 000:051.833 - 0.280ms 
+T2344 000:051.845 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T2344 000:052.267   ConfigTargetSettings() start
+T2344 000:052.273    J-Link Script File: Executing ConfigTargetSettings()
+T2344 000:052.280   Configuring FlashDLNoRMWThreshold=0x200 in order to make sure that option bytes programming is done via read-modify-write
+T2344 000:057.334   ConfigTargetSettings() end - Took 5.06ms
+T2344 000:057.341   InitTarget() start
+T2344 000:057.346    J-Link Script File: Executing InitTarget()
+T2344 000:057.351   SWD selected. Executing JTAG -> SWD switching sequence.
+T2344 000:060.135   DAP initialized successfully.
+T2344 000:060.144   Determining TrustZone configuration...
+T2344 000:062.006     Secure Debug: Enabled (SSD)
+T2344 000:062.014   Determining currently configured transfer type by reading the AHB-AP CSW register.
+T2344 000:063.234     --> Correct transfer type configured. Done.
+T2344 000:063.240   InitTarget() end - Took 5.89ms
+T2344 000:064.182   Found SW-DP with ID 0x6BA02477
+T2344 000:067.424   DPIDR: 0x6BA02477
+T2344 000:067.430   CoreSight SoC-400 or earlier
+T2344 000:067.434   Scanning AP map to find all available APs
+T2344 000:068.951   AP[2]: Stopped AP scan as end of AP map has been reached
+T2344 000:068.956   AP[0]: AHB-AP (IDR: 0x84770001, ADDR: 0x00000000)
+T2344 000:068.960   AP[1]: APB-AP (IDR: 0x54770002, ADDR: 0x01000000)
+T2344 000:068.965   Iterating through AP map to find AHB-AP to use
+T2344 000:070.283   AP[0]: Core found
+T2344 000:070.290   AP[0]: AHB-AP ROM base: 0xE00FE000
+T2344 000:070.941   CPUID register: 0x410FD214. Implementer code: 0x41 (ARM)
+T2344 000:070.946   Feature set: Mainline
+T2344 000:071.662   Cache: No cache
+T2344 000:071.669   Found Cortex-M33 r0p4, Little endian.
+T2344 000:072.561   -- Max. mem block: 0x00010A80
+T2344 000:073.732   
+  ***** Warning: 
+T2344 000:073.736   Cortex-M (ARMv8-M and later): The connected J-Link (S/N 59600183) uses an old firmware module that does not handle I/D-cache correctly. Proper debugging functionality cannot be guaranteed if cache is enabled
+T2344 000:073.746   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T2344 000:074.245   CPU_WriteMem(4 bytes @ 0xE000EDF0)
+T2344 000:074.752   CPU_ReadMem(4 bytes @ 0xE0002000)
+T2344 000:075.240   FPUnit: 8 code (BP) slots and 0 literal slots
+T2344 000:075.244   CPU_ReadMem(4 bytes @ 0xE000EDFC)
+T2344 000:075.865   CPU_WriteMem(4 bytes @ 0xE000EDFC)
+T2344 000:076.497   CPU_ReadMem(4 bytes @ 0xE0001000)
+T2344 000:076.989   CPU_ReadMem(4 bytes @ 0xE0001000)
+T2344 000:077.643   CPU_ReadMem(4 bytes @ 0xE0001028)
+T2344 000:078.248   CPU_ReadMem(4 bytes @ 0xE0001038)
+T2344 000:078.727   CPU_ReadMem(4 bytes @ 0xE0001048)
+T2344 000:079.281   CPU_ReadMem(4 bytes @ 0xE0001058)
+T2344 000:079.764   CPU_WriteMem(4 bytes @ 0xE0001000)
+T2344 000:080.298   CPU_ReadMem(4 bytes @ 0xE000ED88)
+T2344 000:080.839   CPU_WriteMem(4 bytes @ 0xE000ED88)
+T2344 000:081.402   CPU_ReadMem(4 bytes @ 0xE000ED88)
+T2344 000:081.879   CPU_WriteMem(4 bytes @ 0xE000ED88)
+T2344 000:082.432   CPU_ReadMem(4 bytes @ 0xE000EFB8)
+T2344 000:082.917   Security extension: implemented
+T2344 000:082.924   Secure debug: enabled
+T2344 000:082.928   CoreSight components:
+T2344 000:082.932   ROMTbl[0] @ E00FE000
+T2344 000:082.936   CPU_ReadMem(64 bytes @ 0xE00FE000)
+T2344 000:083.908   CPU_ReadMem(32 bytes @ 0xE0044FE0)
+T2344 000:084.578   CPU_ReadMem(4 bytes @ 0xE0044FBC)
+T2344 000:085.128   CPU_ReadMem(4 bytes @ 0xE0044FCC)
+T2344 000:085.642   [0][0]: E0044000 CID B105900D PID 005BB906 DEVARCH 00000000 DEVTYPE 14 CTI (?)
+T2344 000:085.649   CPU_ReadMem(32 bytes @ 0xE0047FE0)
+T2344 000:086.277   CPU_ReadMem(4 bytes @ 0xE0047FBC)
+T2344 000:086.862   CPU_ReadMem(4 bytes @ 0xE0047FCC)
+T2344 000:087.449   [0][1]: E0047000 CID B105900D PID 003BB908 DEVARCH 00000000 DEVTYPE 12 CSTF
+T2344 000:087.454   CPU_ReadMem(32 bytes @ 0xE0048FE0)
+T2344 000:088.156   CPU_ReadMem(4 bytes @ 0xE0048FBC)
+T2344 000:088.681   CPU_ReadMem(4 bytes @ 0xE0048FCC)
+T2344 000:089.153   [0][2]: E0048000 CID B105900D PID 001BB961 DEVARCH 00000000 DEVTYPE 21 TMC
+T2344 000:089.160   CPU_ReadMem(32 bytes @ 0xE0049FE0)
+T2344 000:089.863   [0][3]: E0049000 CID B105F00D PID 001BB101 TSG
+T2344 000:089.872   CPU_ReadMem(32 bytes @ 0xE0040FE0)
+T2344 000:090.599   CPU_ReadMem(4 bytes @ 0xE0040FBC)
+T2344 000:091.131   CPU_ReadMem(4 bytes @ 0xE0040FCC)
+T2344 000:091.652   [0][4]: E0040000 CID B105900D PID 000BBD21 DEVARCH 00000000 DEVTYPE 11 TPIU
+T2344 000:091.657   CPU_ReadMem(32 bytes @ 0xE00FFFE0)
+T2344 000:092.371   [0][5]: E00FF000 CID B105100D PID 000BB4C9 ROM Table
+T2344 000:092.382   ROMTbl[1] @ E00FF000
+T2344 000:092.387   CPU_ReadMem(64 bytes @ 0xE00FF000)
+T2344 000:093.339   CPU_ReadMem(32 bytes @ 0xE000EFE0)
+T2344 000:094.065   CPU_ReadMem(4 bytes @ 0xE000EFBC)
+T2344 000:094.694   CPU_ReadMem(4 bytes @ 0xE000EFCC)
+T2344 000:095.248   [1][0]: E000E000 CID B105900D PID 000BBD21 DEVARCH 47702A04 DEVTYPE 00 Cortex-M33
+T2344 000:095.269   CPU_ReadMem(32 bytes @ 0xE0001FE0)
+T2344 000:096.038   CPU_ReadMem(4 bytes @ 0xE0001FBC)
+T2344 000:096.574   CPU_ReadMem(4 bytes @ 0xE0001FCC)
+T2344 000:097.043   [1][1]: E0001000 CID B105900D PID 000BBD21 DEVARCH 47701A02 DEVTYPE 00 DWT
+T2344 000:097.049   CPU_ReadMem(32 bytes @ 0xE0002FE0)
+T2344 000:097.754   CPU_ReadMem(4 bytes @ 0xE0002FBC)
+T2344 000:098.281   CPU_ReadMem(4 bytes @ 0xE0002FCC)
+T2344 000:098.838   [1][2]: E0002000 CID B105900D PID 000BBD21 DEVARCH 47701A03 DEVTYPE 00 FPB
+T2344 000:098.851   CPU_ReadMem(32 bytes @ 0xE0000FE0)
+T2344 000:099.598   CPU_ReadMem(4 bytes @ 0xE0000FBC)
+T2344 000:100.157   CPU_ReadMem(4 bytes @ 0xE0000FCC)
+T2344 000:100.769   [1][3]: E0000000 CID B105900D PID 000BBD21 DEVARCH 47701A01 DEVTYPE 43 ITM
+T2344 000:100.795   CPU_ReadMem(32 bytes @ 0xE0041FE0)
+T2344 000:101.568   CPU_ReadMem(4 bytes @ 0xE0041FBC)
+T2344 000:102.214   CPU_ReadMem(4 bytes @ 0xE0041FCC)
+T2344 000:102.887   [1][5]: E0041000 CID B105900D PID 002BBD21 DEVARCH 47724A13 DEVTYPE 13 ETM
+T2344 000:102.917   CPU_ReadMem(32 bytes @ 0xE0042FE0)
+T2344 000:103.666   CPU_ReadMem(4 bytes @ 0xE0042FBC)
+T2344 000:104.119   CPU_ReadMem(4 bytes @ 0xE0042FCC)
+T2344 000:104.627   [1][6]: E0042000 CID B105900D PID 000BBD21 DEVARCH 47701A14 DEVTYPE 14 CSS600-CTI
+T2344 000:104.680   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T2344 000:105.266   Data:  01 00 10 01
+T2344 000:105.289   Debug reg: DHCSR
+T2344 000:105.298 - 53.452ms returns 0
+T2344 000:105.348 JLINK_ReadMem(0x400E002C, 0x4 Bytes, ...)
+T2344 000:105.362   CPU_ReadMem(4 bytes @ 0x400E002C)
+T2344 000:105.897   Data:  01 00 00 00
+T2344 000:105.910 - 0.562ms returns 0
+T2344 000:105.939 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T2344 000:105.949   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T2344 000:106.457   Data:  01 00 10 01
+T2344 000:106.469   Debug reg: DHCSR
+T2344 000:106.476 - 0.538ms returns 0
+T2344 000:106.526 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T2344 000:106.537   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T2344 000:107.035   Data:  01 00 10 01
+T2344 000:107.058   Debug reg: DHCSR
+T2344 000:107.064 - 0.538ms returns 0
+T2344 000:107.071 JLINK_ReadMem(0x400E001C, 0x4 Bytes, ...)
+T2344 000:107.079   CPU_ReadMem(4 bytes @ 0x400E001C)
+T2344 000:107.597   Data:  00 FC FF 00
+T2344 000:107.614 - 0.543ms returns 0
+T2344 000:107.630 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T2344 000:107.642   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T2344 000:108.144   Data:  01 00 10 01
+T2344 000:108.152   Debug reg: DHCSR
+T2344 000:108.156 - 0.526ms returns 0
+T2344 000:108.162 JLINK_ReadMem(0x400E0018, 0x4 Bytes, ...)
+T2344 000:108.168   CPU_ReadMem(4 bytes @ 0x400E0018)
+T2344 000:108.661   Data:  00 80 FF 00
+T2344 000:108.676 - 0.513ms returns 0
+T2344 000:108.688 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T2344 000:108.699   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T2344 000:109.250   Data:  01 00 10 01
+T2344 000:109.260   Debug reg: DHCSR
+T2344 000:109.267 - 0.579ms returns 0
+T2344 000:109.275 JLINK_ReadMem(0x400E0020, 0x4 Bytes, ...)
+T2344 000:109.284   CPU_ReadMem(4 bytes @ 0x400E0020)
+T2344 000:109.759   Data:  00 FC 00 00
+T2344 000:109.766 - 0.491ms returns 0
+T2344 000:109.776 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T2344 000:109.781   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T2344 000:110.293   Data:  01 00 10 01
+T2344 000:110.302   Debug reg: DHCSR
+T2344 000:110.306 - 0.531ms returns 0
+T2344 000:110.313 JLINK_ReadMem(0x400E0028, 0x4 Bytes, ...)
+T2344 000:110.319   CPU_ReadMem(4 bytes @ 0x400E0028)
+T2344 000:110.806   Data:  00 FC 1F 00
+T2344 000:110.812 - 0.498ms returns 0
+T2344 000:110.820 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T2344 000:110.825   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T2344 000:111.325   Data:  01 00 10 01
+T2344 000:111.330   Debug reg: DHCSR
+T2344 000:111.335 - 0.515ms returns 0
+T2344 000:111.339 JLINK_ReadMem(0x400E0024, 0x4 Bytes, ...)
+T2344 000:111.343   CPU_ReadMem(4 bytes @ 0x400E0024)
+T2344 000:111.825   Data:  00 E0 1F 00
+T2344 000:111.830 - 0.491ms returns 0
+T2344 000:111.836 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T2344 000:111.840   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T2344 000:112.410   Data:  01 00 10 01
+T2344 000:112.414   Debug reg: DHCSR
+T2344 000:112.419 - 0.582ms returns 0
+T2344 000:112.423 JLINK_ReadMem(0x400E002C, 0x4 Bytes, ...)
+T2344 000:112.426   CPU_ReadMem(4 bytes @ 0x400E002C)
+T2344 000:112.979   Data:  01 00 00 00
+T2344 000:112.984 - 0.561ms returns 0
+T2344 000:115.342 JLINK_Close()
+T2344 000:135.335 - 19.992ms
+T2344 000:135.352   
+T2344 000:135.355   Closed
