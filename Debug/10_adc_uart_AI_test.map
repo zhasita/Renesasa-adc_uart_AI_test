@@ -1,0 +1,1723 @@
+     VMA      LMA     Size Align Out     In      Symbol
+       0        0        0     1 RAM_START = 0x20000000
+       0        0        0     1 RAM_LENGTH = 0x00080000
+       0        0        0     1 FLASH_START = 0x00000000
+       0        0        0     1 FLASH_LENGTH = 0x00200000
+       0        0        0     1 DATA_FLASH_START = 0x08000000
+       0        0        0     1 DATA_FLASH_LENGTH = 0x00002000
+       0        0        0     1 QSPI_FLASH_START = 0x60000000
+       0        0        0     1 QSPI_FLASH_LENGTH = 0x04000000
+       0        0        0     1 OSPI0_CS0_START = 0x68000000
+       0        0        0     1 OSPI0_CS0_LENGTH = 0x08000000
+       0        0        0     1 OSPI0_CS1_START = 0x70000000
+       0        0        0     1 OSPI0_CS1_LENGTH = 0x10000000
+       0        0        0     1 OPTION_SETTING_OFS0_START = 0x0100a100
+       0        0        0     1 OPTION_SETTING_OFS0_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_DUALSEL_START = 0x0100a110
+       0        0        0     1 OPTION_SETTING_DUALSEL_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OFS1_START = 0x0100a180
+       0        0        0     1 OPTION_SETTING_OFS1_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_BANKSEL_START = 0x0100a190
+       0        0        0     1 OPTION_SETTING_BANKSEL_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_BPS_START = 0x0100a1c0
+       0        0        0     1 OPTION_SETTING_BPS_LENGTH = 0x00000010
+       0        0        0     1 OPTION_SETTING_PBPS_START = 0x0100a1e0
+       0        0        0     1 OPTION_SETTING_PBPS_LENGTH = 0x00000010
+       0        0        0     1 OPTION_SETTING_OFS1_SEC_START = 0x0100a200
+       0        0        0     1 OPTION_SETTING_OFS1_SEC_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_BANKSEL_SEC_START = 0x0100a210
+       0        0        0     1 OPTION_SETTING_BANKSEL_SEC_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_BPS_SEC_START = 0x0100a240
+       0        0        0     1 OPTION_SETTING_BPS_SEC_LENGTH = 0x00000010
+       0        0        0     1 OPTION_SETTING_PBPS_SEC_START = 0x0100a260
+       0        0        0     1 OPTION_SETTING_PBPS_SEC_LENGTH = 0x00000010
+       0        0        0     1 OPTION_SETTING_OFS1_SEL_START = 0x0100a280
+       0        0        0     1 OPTION_SETTING_OFS1_SEL_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_BANKSEL_SEL_START = 0x0100a290
+       0        0        0     1 OPTION_SETTING_BANKSEL_SEL_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_BPS_SEL_START = 0x0100a2c0
+       0        0        0     1 OPTION_SETTING_BPS_SEL_LENGTH = 0x00000010
+60000000 60000000        0     1 .qspi_flash.startof
+60000000 60000000        0     1         __ddsc_QSPI_FLASH_START = .
+68000000 68000000        0     1 .ospi0_cs0.startof
+68000000 68000000        0     1         __ddsc_OSPI0_CS0_START = .
+68000000 68000000        0     1 __ospi0_cs0_from_qspi_flash$$
+68000000 68000000        0     1         __ospi0_cs0_from_qspi_flash$$Base = .
+68000000 68000000        0     1         __ospi0_cs0_from_qspi_flash$$Load = LOADADDR ( __ospi0_cs0_from_qspi_flash$$ )
+68000000 68000000        0     1         __ospi0_cs0_from_qspi_flash$$Limit = .
+20000000 20000000        0     1 .ram.startof
+20000000 20000000        0     1         __ddsc_RAM_START = .
+20000000 20000000        0     1 __ram_dtc_vector$$
+20000000 20000000        0     1         __ram_dtc_vector$$Base = .
+20000000 20000000        0     1         __ram_dtc_vector$$Limit = .
+20000000 20000000        0     1 __ram_from_qspi_flash$$
+20000000 20000000        0     1         __ram_from_qspi_flash$$Base = .
+20000000 20000000        0     1         __ram_from_qspi_flash$$Load = LOADADDR ( __ram_from_qspi_flash$$ )
+20000000 20000000        0     1         __ram_from_qspi_flash$$Limit = .
+60000000 60000000        0     1 __qspi_flash_readonly$$
+60000000 60000000        0     1         __qspi_flash_readonly$$Base = .
+60000000 60000000        0     1         __qspi_flash_readonly$$Limit = .
+60000000 60000000        0     1 __qspi_flash_noinit$$
+60000000 60000000        0     1         __qspi_flash_noinit$$Base = .
+60000000 60000000        0     1         __qspi_flash_noinit$$Limit = .
+60000000 60000000        0     1 .qspi_flash.endof
+60000000 60000000        0     1         __ddsc_QSPI_FLASH_END = .
+70000000 70000000        0     1 .ospi0_cs1.startof
+70000000 70000000        0     1         __ddsc_OSPI0_CS1_START = .
+68000000 68000000        0     1 __ospi0_cs0_from_ospi0_cs1$$
+68000000 68000000        0     1         __ospi0_cs0_from_ospi0_cs1$$Base = .
+68000000 68000000        0     1         __ospi0_cs0_from_ospi0_cs1$$Load = LOADADDR ( __ospi0_cs0_from_ospi0_cs1$$ )
+68000000 68000000        0     1         __ospi0_cs0_from_ospi0_cs1$$Limit = .
+20000000 20000000        0     1 __ram_from_ospi0_cs1$$
+20000000 20000000        0     1         __ram_from_ospi0_cs1$$Base = .
+20000000 20000000        0     1         __ram_from_ospi0_cs1$$Load = LOADADDR ( __ram_from_ospi0_cs1$$ )
+20000000 20000000        0     1         __ram_from_ospi0_cs1$$Limit = .
+70000000 70000000        0     1 __ospi0_cs1_readonly$$
+70000000 70000000        0     1         __ospi0_cs1_readonly$$Base = .
+70000000 70000000        0     1         __ospi0_cs1_readonly$$Limit = .
+70000000 70000000        0     1 __ospi0_cs1_noinit$$
+70000000 70000000        0     1         __ospi0_cs1_noinit$$Base = .
+70000000 70000000        0     1         __ospi0_cs1_noinit$$Limit = .
+70000000 70000000        0     1 .ospi0_cs1.endof
+70000000 70000000        0     1         __ddsc_OSPI0_CS1_END = .
+ 8000000  8000000        0     1 .data_flash.startof
+ 8000000  8000000        0     1         __ddsc_DATA_FLASH_START = .
+68000000 68000000        0     1 __ospi0_cs0_from_data_flash$$
+68000000 68000000        0     1         __ospi0_cs0_from_data_flash$$Base = .
+68000000 68000000        0     1         __ospi0_cs0_from_data_flash$$Load = LOADADDR ( __ospi0_cs0_from_data_flash$$ )
+68000000 68000000        0     1         __ospi0_cs0_from_data_flash$$Limit = .
+20000000 20000000        0     1 __ram_from_data_flash$$
+20000000 20000000        0     1         __ram_from_data_flash$$Base = .
+20000000 20000000        0     1         __ram_from_data_flash$$Load = LOADADDR ( __ram_from_data_flash$$ )
+20000000 20000000        0     1         __ram_from_data_flash$$Limit = .
+ 8000000  8000000        0     1 __data_flash_readonly$$
+ 8000000  8000000        0     1         __data_flash_readonly$$Base = .
+ 8000000  8000000        0     1         __data_flash_readonly$$Limit = .
+ 8000000  8000000        0     1 __data_flash_noinit$$
+ 8000000  8000000        0     1         __data_flash_noinit$$Base = .
+ 8000000  8000000        0     1         __data_flash_noinit$$Limit = .
+ 8000000  8000000        0     1 .data_flash.endof
+ 8000000  8000000        0     1         __ddsc_DATA_FLASH_END = .
+       0        0        0     1 .flash.startof
+       0        0        0     1         __ddsc_FLASH_START = .
+       0        0       54     4 __flash_vectors$$
+       0        0        0     1         __flash_vectors$$Base = .
+       0        0        0     1         _VECTORS = .
+       0        0       40     4         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.fixed_vectors)
+       0        0       40     1                 __Vectors
+      40       40       14     4         ./ra_gen/vector_data.o:(.application_vectors)
+      40       40       14     1                 g_vector_table
+      54       54        0     1         __flash_vectors$$Limit = .
+      54       54        0     1 __flash_noinit$$
+      54       54        0     1         __flash_noinit$$Base = .
+      54       54        0     1         __flash_noinit$$Limit = .
+68000000 68000000        0     1 __ospi0_cs0_from_flash$$
+68000000 68000000        0     1         __ospi0_cs0_from_flash$$Base = .
+68000000 68000000        0     1         __ospi0_cs0_from_flash$$Load = LOADADDR ( __ospi0_cs0_from_flash$$ )
+68000000 68000000        0     1         __ospi0_cs0_from_flash$$Limit = .
+68000000 68000000        0     1 __ospi0_cs0_noinit_nocache$$
+68000000 68000000        0     1         __ospi0_cs0_noinit_nocache$$Base = .
+68000000 68000000        0     1         __ospi0_cs0_noinit_nocache$$Limit = .
+68000000 68000000        0     1 __ospi0_cs0_zero_nocache$$
+68000000 68000000        0     1         __ospi0_cs0_zero_nocache$$Base = .
+68000000 68000000        0     1         . = ALIGN ( 32 )
+68000000 68000000        0     1         __ospi0_cs0_zero_nocache$$Limit = .
+68000000 68000000        0     1 __ospi0_cs0_noinit$$
+68000000 68000000        0     1         __ospi0_cs0_noinit$$Base = .
+68000000 68000000        0     1         __ospi0_cs0_noinit$$Limit = .
+68000000 68000000        0     1 __ospi0_cs0_zero$$
+68000000 68000000        0     1         __ospi0_cs0_zero$$Base = .
+68000000 68000000        0     1         __ospi0_cs0_zero$$Limit = .
+68000000 68000000        0     1 .ospi0_cs0.endof
+68000000 68000000        0     1         __ddsc_OSPI0_CS0_END = .
+20000000       54       2c     4 __ram_from_flash$$
+20000000       54        0     1         __ram_from_flash$$Base = .
+20000000       54        0     1         __ram_from_flash$$Load = LOADADDR ( __ram_from_flash$$ )
+20000000       54       10     4         ./src/debug_uart/bsp_debug_uart.o:(.data.__uart_stdout)
+20000000       54       10     1                 __uart_stdout
+20000010       64        4     1         ./ra_gen/common_data.o:(.data.g_uart4_baud_setting)
+20000010       64        4     1                 g_uart4_baud_setting
+20000014       68        4     4         ./ra_gen/common_data.o:(.data.g_comms_uart0_extended_cfg)
+20000014       68        4     1                 g_comms_uart0_extended_cfg
+20000018       6c        8     4         ./ra_gen/common_data.o:(.data.g_rai_data_collector0_frame_buf)
+20000018       6c        8     1                 g_rai_data_collector0_frame_buf
+20000020       74        c     4         ./ra_gen/common_data.o:(.data.g_rai_data_collector0_extended_cfg)
+20000020       74        c     1                 g_rai_data_collector0_extended_cfg
+2000002c       80        0     1         __ram_from_flash$$Limit = .
+20000040 20000040        0     1 __ram_noinit_nocache$$
+20000040 20000040        0     1         __ram_noinit_nocache$$Base = .
+20000040 20000040        0     1         __ram_noinit_nocache$$Limit = .
+20000040 20000040        0     1 __ram_zero_nocache$$
+20000040 20000040        0     1         __ram_zero_nocache$$Base = .
+20000040 20000040        0     1         . = ALIGN ( 32 )
+20000040 20000040        0     1         __ram_zero_nocache$$Limit = .
+20000040 20000040     141c     8 __ram_noinit$$
+20000040 20000040        0     1         __ram_noinit$$Base = .
+20000040 20000040     1000     8         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.bss.g_heap)
+20000040 20000040     1000     1                 g_heap
+20001040 20001040      400     8         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.bss.g_main_stack)
+20001040 20001040      400     1                 g_main_stack
+20001440 20001440       1c     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.ram_noinit)
+20001440 20001440       1c     1                 g_clock_freq
+2000145c 2000145c        0     1         __ram_noinit$$Limit = .
+20001460 20001460      774    16 __ram_zero$$
+20001460 20001460        0     1         __ram_zero$$Base = .
+20001460 20001460        1     1         ./src/debug_uart/bsp_debug_uart.o:(.bss.uart_send_complete_flag)
+20001460 20001460        1     1                 uart_send_complete_flag
+20001464 20001464        4     4         ./src/bsp_SysTick/bsp_SysTick.o:(.bss.IT_Period)
+20001464 20001464        4     1                 IT_Period
+20001468 20001468        4     4         ./src/bsp_SysTick/bsp_SysTick.o:(.bss.IT_Nums)
+20001468 20001468        4     1                 IT_Nums
+2000146c 2000146c        1     1         ./src/adc/bsp_adc.o:(.bss.scan_complete_flag)
+2000146c 2000146c        1     1                 scan_complete_flag
+2000146e 2000146e        2     2         ./src/hal_entry.o:(.bss.adc_raw_value)
+2000146e 2000146e        2     1                 adc_raw_value
+20001470 20001470       30     4         ./ra_gen/common_data.o:(.bss.g_uart4_ctrl)
+20001470 20001470       30     1                 g_uart4_ctrl
+200014a0 200014a0       14     4         ./ra_gen/common_data.o:(.bss.g_comms_uart0_ctrl)
+200014a0 200014a0       14     1                 g_comms_uart0_ctrl
+200014b4 200014b4       c8     4         ./ra_gen/common_data.o:(.bss.g_rai_data_collector0_data_feed_channel0_frame_buffer)
+200014b4 200014b4       c8     1                 g_rai_data_collector0_data_feed_channel0_frame_buffer
+2000157c 2000157c       10     4         ./ra_gen/common_data.o:(.bss.g_rai_data_collector0_frame_buf_hnd)
+2000157c 2000157c       10     1                 g_rai_data_collector0_frame_buf_hnd
+2000158c 2000158c       14     4         ./ra_gen/common_data.o:(.bss.g_rai_data_collector0_ctrl)
+2000158c 2000158c       14     1                 g_rai_data_collector0_ctrl
+200015a0 200015a0      58c     4         ./ra_gen/common_data.o:(.bss.g_rai_data_shipper0_ctrl)
+200015a0 200015a0      58c     1                 g_rai_data_shipper0_ctrl
+20001b2c 20001b2c        8     4         ./ra_gen/common_data.o:(.bss.g_ioport_ctrl)
+20001b2c 20001b2c        8     1                 g_ioport_ctrl
+20001b34 20001b34       24     4         ./ra_gen/hal_data.o:(.bss.g_adc0_ctrl)
+20001b34 20001b34       24     1                 g_adc0_ctrl
+20001b58 20001b58       40     4         ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o:(.bss.g_bsp_group_irq_sources)
+20001b58 20001b58       40     1                 g_bsp_group_irq_sources
+20001b98 20001b98        4     4         ./ra/fsp/src/bsp/mcu/all/bsp_io.o:(.bss.g_protect_pfswe_counter)
+20001b98 20001b98        4     1                 g_protect_pfswe_counter
+20001b9c 20001b9c       14     4         ./ra/fsp/src/bsp/mcu/all/bsp_irq.o:(.bss.gp_renesas_isr_context)
+20001b9c 20001b9c       14     1                 gp_renesas_isr_context
+20001bb0 20001bb0        a     2         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.bss.g_protect_counters)
+20001bb0 20001bb0        a     1                 g_protect_counters
+20001bbc 20001bbc        4     4         ./ra/fsp/src/bsp/mcu/all/bsp_sbrk.o:(.bss.sbrk.current_block_offset)
+20001bbc 20001bbc        4     1                 sbrk.current_block_offset
+20001bc0 20001bc0        4     4         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.bss.SystemCoreClock)
+20001bc0 20001bc0        4     1                 SystemCoreClock
+20001bd0 20001bd0        4    16         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_read_tp.S.o):(.bss)
+20001bd0 20001bd0        4     1                 __tls
+20001bd4 20001bd4        0     1         __ram_zero$$Limit = .
+20001bd4 20001bd4        0     1 __ram_tdata$$
+20001bd4 20001bd4        0     1         __ram_tdata$$Base = .
+20001bd4 20001bd4        0     1         __ram_tdata$$Load = LOADADDR ( __ram_tdata$$ )
+20001bd4 20001bd4        0     1         __ram_tdata$$Limit = .
+20001bd4 20001bd4        4     4 __ram_tbss$$
+20001bd4 20001bd4        0     1         __ram_tbss$$Base = .
+20001bd4 20001bd4        4     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_errno_errno.c.o):(.tbss)
+       0        0        4     1                 errno
+20001bd8 20001bd8        0     1         __ram_tbss$$Limit = .
+20001bd8 20001bd8        0     1 __ram_thread_stack$$
+20001bd8 20001bd8        0     1         __ram_thread_stack$$Base = .
+20001bd8 20001bd8        0     1         __ram_thread_stack$$Limit = .
+20002000 20002000        0     1 .ram.endof
+20002000 20002000        0     1         __ddsc_RAM_END = .
+20002000 20002000        0     1 .ram.flat_nsc
+20002000 20002000        0     1         __ddsc_RAM_NSC = .
+      80       80     6d62    16 __flash_readonly$$
+      80       80        0     1         __flash_readonly$$Base = .
+      80       80        0     4         ./src/led/bsp_led.o:(.text)
+      80       80       1c     4         ./src/led/bsp_led.o:(.text.LED_Init)
+      80       80        0     1                 $t.0
+      81       81       1c     1                 LED_Init
+      9c       9c        0     4         ./src/debug_uart/bsp_debug_uart.o:(.text)
+      9c       9c       4a     4         ./src/debug_uart/bsp_debug_uart.o:(.text.Debug_UART4_Init)
+      9c       9c        0     1                 $t.0
+      9d       9d       4a     1                 Debug_UART4_Init
+      e8       e8       c6     4         ./src/debug_uart/bsp_debug_uart.o:(.text.debug_uart4_callback)
+      e8       e8        0     1                 $t.1
+      e9       e9       c6     1                 debug_uart4_callback
+     118      118        0     1                 $d.2
+     11e      11e        0     1                 $t.3
+     1b0      1b0       44     4         ./src/debug_uart/bsp_debug_uart.o:(.text.uart_putchar)
+     1b0      1b0        0     1                 $t.4
+     1b1      1b1       44     1                 uart_putchar
+     1f4      1f4        0     4         ./src/bsp_SysTick/bsp_SysTick.o:(.text)
+     1f4      1f4       54     4         ./src/bsp_SysTick/bsp_SysTick.o:(.text.SysTick_Init)
+     1f4      1f4        0     1                 $t.0
+     1f5      1f5       54     1                 SysTick_Init
+     248      248       54     4         ./src/bsp_SysTick/bsp_SysTick.o:(.text.SysTick_Config)
+     248      248        0     1                 $t.1
+     249      249       54     1                 SysTick_Config
+     29c      29c       4a     4         ./src/bsp_SysTick/bsp_SysTick.o:(.text.SysTick_Delay)
+     29c      29c        0     1                 $t.2
+     29d      29d       4a     1                 SysTick_Delay
+     2e8      2e8       20     4         ./src/bsp_SysTick/bsp_SysTick.o:(.text.SysTick_Handler)
+     2e8      2e8        0     1                 $t.3
+     2e9      2e9       20     1                 SysTick_Handler
+     308      308       3a     4         ./src/bsp_SysTick/bsp_SysTick.o:(.text.__NVIC_SetPriority)
+     308      308        0     1                 $t.4
+     309      309       3a     1                 __NVIC_SetPriority
+     344      344        0     4         ./src/adc/bsp_adc.o:(.text)
+     344      344       22     4         ./src/adc/bsp_adc.o:(.text.adc_callback)
+     344      344        0     1                 $t.0
+     345      345       22     1                 adc_callback
+     368      368       5a     4         ./src/adc/bsp_adc.o:(.text.ADC_Init)
+     368      368        0     1                 $t.1
+     369      369       5a     1                 ADC_Init
+     3c8      3c8       f8     8         ./src/adc/bsp_adc.o:(.text.Read_ADC_Voltage_Value)
+     3c8      3c8        0     1                 $t.2
+     3c9      3c9       f8     1                 Read_ADC_Voltage_Value
+     4b0      4b0        0     1                 $d.3
+     4c0      4c0        0     4         ./src/hal_entry.o:(.text)
+     4c0      4c0       d0     4         ./src/hal_entry.o:(.text.hal_entry)
+     4c0      4c0        0     1                 $t.0
+     4c1      4c1       d0     1                 hal_entry
+     590      590        8     4         ./src/hal_entry.o:(.text.rai_data_collector0_callback)
+     590      590        0     1                 $t.1
+     591      591        8     1                 rai_data_collector0_callback
+     598      598        8     4         ./src/hal_entry.o:(.text.rai_data_collector0_error_callback)
+     598      598        0     1                 $t.2
+     599      599        8     1                 rai_data_collector0_error_callback
+     5a0      5a0       12     4         ./src/hal_entry.o:(.text.rai_data_shipper0_callback)
+     5a0      5a0        0     1                 $t.3
+     5a1      5a1       12     1                 rai_data_shipper0_callback
+     5b4      5b4        0     4         ./src/hal_warmstart.o:(.text)
+     5b4      5b4       32     4         ./src/hal_warmstart.o:(.text.R_BSP_WarmStart)
+     5b4      5b4        0     1                 $t.0
+     5b5      5b5       32     1                 R_BSP_WarmStart
+     5e8      5e8        0     4         ./ra_gen/common_data.o:(.text)
+     5e8      5e8        2     4         ./ra_gen/common_data.o:(.text.g_common_init)
+     5e8      5e8        0     1                 $t.0
+     5e9      5e9        2     1                 g_common_init
+     5ec      5ec        0     4         ./ra_gen/hal_data.o:(.text)
+     5ec      5ec        a     4         ./ra_gen/hal_data.o:(.text.g_hal_init)
+     5ec      5ec        0     1                 $t.0
+     5ed      5ed        a     1                 g_hal_init
+     5f8      5f8        0     4         ./ra_gen/main.o:(.text)
+     5f8      5f8       16     4         ./ra_gen/main.o:(.text.main)
+     5f8      5f8        0     1                 $t.0
+     5f9      5f9       16     1                 main
+     610      610        0     4         ./ra_gen/pin_data.o:(.text)
+     610      610        0     4         ./ra_gen/vector_data.o:(.text)
+     610      610        0     4         ./ra/fsp/src/rm_rai_data_shipper/rm_rai_data_shipper.o:(.text)
+     610      610      144     4         ./ra/fsp/src/rm_rai_data_shipper/rm_rai_data_shipper.o:(.text.RM_RAI_DATA_SHIPPER_Open)
+     610      610        0     1                 $t.0
+     611      611      144     1                 RM_RAI_DATA_SHIPPER_Open
+     754      754        e     4         ./ra/fsp/src/rm_rai_data_shipper/rm_rai_data_shipper.o:(.text.RM_RAI_DATA_SHIPPER_Read)
+     754      754        0     1                 $t.1
+     755      755        e     1                 RM_RAI_DATA_SHIPPER_Read
+     764      764      2b0     4         ./ra/fsp/src/rm_rai_data_shipper/rm_rai_data_shipper.o:(.text.RM_RAI_DATA_SHIPPER_Write)
+     764      764        0     1                 $t.2
+     765      765      2b0     1                 RM_RAI_DATA_SHIPPER_Write
+     a14      a14       44     4         ./ra/fsp/src/rm_rai_data_shipper/rm_rai_data_shipper.o:(.text.RM_RAI_DATA_SHIPPER_Close)
+     a14      a14        0     1                 $t.3
+     a15      a15       44     1                 RM_RAI_DATA_SHIPPER_Close
+     a58      a58       98     4         ./ra/fsp/src/rm_rai_data_shipper/rm_rai_data_shipper.o:(.text.rai_data_shipper_write_callback)
+     a58      a58        0     1                 $t.4
+     a59      a59       98     1                 rai_data_shipper_write_callback
+     af0      af0       30     4         ./ra/fsp/src/rm_rai_data_shipper/rm_rai_data_shipper.o:(.text.rai_data_shipper_notify_application)
+     af0      af0        0     1                 $t.5
+     af1      af1       30     1                 rai_data_shipper_notify_application
+     b20      b20       e4     4         ./ra/fsp/src/rm_rai_data_shipper/rm_rai_data_shipper.o:(.text.rai_data_shipper_start_next_transmission)
+     b20      b20        0     1                 $t.6
+     b21      b21       e4     1                 rai_data_shipper_start_next_transmission
+     c04      c04        0     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.text)
+     c04      c04       fe     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.text.RM_RAI_DATA_COLLECTOR_Open)
+     c04      c04        0     1                 $t.0
+     c05      c05       fe     1                 RM_RAI_DATA_COLLECTOR_Open
+     d04      d04       26     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.text.RM_RAI_DATA_COLLECTOR_SnapshotChannelRegister)
+     d04      d04        0     1                 $t.1
+     d05      d05       26     1                 RM_RAI_DATA_COLLECTOR_SnapshotChannelRegister
+     d2c      d2c       12     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.text.RM_RAI_DATA_COLLECTOR_BufferRelease)
+     d2c      d2c        0     1                 $t.2
+     d2d      d2d       12     1                 RM_RAI_DATA_COLLECTOR_BufferRelease
+     d40      d40       5c     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.text.RM_RAI_DATA_COLLECTOR_BufferReset)
+     d40      d40        0     1                 $t.3
+     d41      d41       5c     1                 RM_RAI_DATA_COLLECTOR_BufferReset
+     d9c      d9c       54     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.text.RM_RAI_DATA_COLLECTOR_SnapshotStart)
+     d9c      d9c        0     1                 $t.4
+     d9d      d9d       54     1                 RM_RAI_DATA_COLLECTOR_SnapshotStart
+     df0      df0       52     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.text.RM_RAI_DATA_COLLECTOR_SnapshotStop)
+     df0      df0        0     1                 $t.5
+     df1      df1       52     1                 RM_RAI_DATA_COLLECTOR_SnapshotStop
+     e44      e44       7e     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.text.RM_RAI_DATA_COLLECTOR_ChannelBufferGet)
+     e44      e44        0     1                 $t.6
+     e45      e45       7e     1                 RM_RAI_DATA_COLLECTOR_ChannelBufferGet
+     ec4      ec4       88     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.text.RM_RAI_DATA_COLLECTOR_ChannelWrite)
+     ec4      ec4        0     1                 $t.7
+     ec5      ec5       88     1                 RM_RAI_DATA_COLLECTOR_ChannelWrite
+     f4c      f4c       74     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.text.RM_RAI_DATA_COLLECTOR_Close)
+     f4c      f4c        0     1                 $t.8
+     f4d      f4d       74     1                 RM_RAI_DATA_COLLECTOR_Close
+     fc0      fc0       1e     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.text.rm_rai_data_collector_dtc_end_cb)
+     fc0      fc0        0     1                 $t.9
+     fc1      fc1       1e     1                 rm_rai_data_collector_dtc_end_cb
+     fe0      fe0      14c     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.text.rm_rai_data_collector_dtc_update_info)
+     fe0      fe0        0     1                 $t.10
+     fe1      fe1      14c     1                 rm_rai_data_collector_dtc_update_info
+    112c     112c       e2     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.text.rm_rai_data_collector_prepare_next_buffer)
+    112c     112c        0     1                 $t.11
+    112d     112d       e2     1                 rm_rai_data_collector_prepare_next_buffer
+    1210     1210       34     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.text.rm_rai_data_collector_error_notification)
+    1210     1210        0     1                 $t.12
+    1211     1211       34     1                 rm_rai_data_collector_error_notification
+    1244     1244       b6     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.text.rm_rai_data_collector_submit_frame_buffers)
+    1244     1244        0     1                 $t.13
+    1245     1245       b6     1                 rm_rai_data_collector_submit_frame_buffers
+    12fc     12fc        0     4         ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o:(.text)
+    12fc     12fc       9c     4         ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o:(.text.RM_COMMS_UART_Open)
+    12fc     12fc        0     1                 $t.0
+    12fd     12fd       9c     1                 RM_COMMS_UART_Open
+    1398     1398       4a     4         ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o:(.text.RM_COMMS_UART_Close)
+    1398     1398        0     1                 $t.1
+    1399     1399       4a     1                 RM_COMMS_UART_Close
+    13e4     13e4       3a     4         ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o:(.text.RM_COMMS_UART_Read)
+    13e4     13e4        0     1                 $t.2
+    13e5     13e5       3a     1                 RM_COMMS_UART_Read
+    1420     1420       3a     4         ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o:(.text.RM_COMMS_UART_Write)
+    1420     1420        0     1                 $t.3
+    1421     1421       3a     1                 RM_COMMS_UART_Write
+    145c     145c       10     4         ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o:(.text.RM_COMMS_UART_WriteRead)
+    145c     145c        0     1                 $t.4
+    145d     145d       10     1                 RM_COMMS_UART_WriteRead
+    146c     146c       1e     4         ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o:(.text.RM_COMMS_UART_CallbackSet)
+    146c     146c        0     1                 $t.5
+    146d     146d       1e     1                 RM_COMMS_UART_CallbackSet
+    148c     148c       56     4         ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o:(.text.rm_comms_uart_callback)
+    148c     148c        0     1                 $t.6
+    148d     148d       56     1                 rm_comms_uart_callback
+    14e4     14e4       2e     4         ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o:(.text.rm_comms_uart_notify_application)
+    14e4     14e4        0     1                 $t.7
+    14e5     14e5       2e     1                 rm_comms_uart_notify_application
+    1514     1514        0     4         ./ra/fsp/src/rm_comms_lock/rm_comms_lock.o:(.text)
+    1514     1514        0     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text)
+    1514     1514      1b4     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_SCI_UART_Open)
+    1514     1514        0     1                 $t.0
+    1515     1515      1b4     1                 R_SCI_UART_Open
+    16c8     16c8       22     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_SCI_UART_Read)
+    16c8     16c8        0     1                 $t.1
+    16c9     16c9       22     1                 R_SCI_UART_Read
+    16ec     16ec       70     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_SCI_UART_Write)
+    16ec     16ec        0     1                 $t.2
+    16ed     16ed       70     1                 R_SCI_UART_Write
+    175c     175c       78     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_SCI_UART_BaudSet)
+    175c     175c        0     1                 $t.3
+    175d     175d       78     1                 R_SCI_UART_BaudSet
+    17d4     17d4       18     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_SCI_UART_InfoGet)
+    17d4     17d4        0     1                 $t.4
+    17d5     17d5       18     1                 R_SCI_UART_InfoGet
+    17ec     17ec       68     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_SCI_UART_Abort)
+    17ec     17ec        0     1                 $t.5
+    17ed     17ed       68     1                 R_SCI_UART_Abort
+    1854     1854       26     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_SCI_UART_CallbackSet)
+    1854     1854        0     1                 $t.6
+    1855     1855       26     1                 R_SCI_UART_CallbackSet
+    187c     187c       8e     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_SCI_UART_Close)
+    187c     187c        0     1                 $t.7
+    187d     187d       8e     1                 R_SCI_UART_Close
+    190c     190c       1c     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_SCI_UART_ReadStop)
+    190c     190c        0     1                 $t.8
+    190d     190d       1c     1                 R_SCI_UART_ReadStop
+    1928     1928        a     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_SCI_UART_ReceiveSuspend)
+    1928     1928        0     1                 $t.9
+    1929     1929        a     1                 R_SCI_UART_ReceiveSuspend
+    1934     1934        a     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_SCI_UART_ReceiveResume)
+    1934     1934        0     1                 $t.10
+    1935     1935        a     1                 R_SCI_UART_ReceiveResume
+    1940     1940       42     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.r_sci_irqs_cfg)
+    1940     1940        0     1                 $t.11
+    1941     1941       42     1                 r_sci_irqs_cfg
+    1984     1984        8     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.r_sci_negate_de_pin)
+    1984     1984        0     1                 $t.12
+    1985     1985        8     1                 r_sci_negate_de_pin
+    198c     198c      11e     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.r_sci_uart_config_set)
+    198c     198c        0     1                 $t.13
+    198d     198d      11e     1                 r_sci_uart_config_set
+    1aac     1aac       18     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_BSP_IrqEnable)
+    1aac     1aac        0     1                 $t.14
+    1aad     1aad       18     1                 R_BSP_IrqEnable
+    1ac4     1ac4       2e     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_BSP_IrqDisable)
+    1ac4     1ac4        0     1                 $t.15
+    1ac5     1ac5       2e     1                 R_BSP_IrqDisable
+    1af4     1af4       44     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.r_sci_uart_baud_set)
+    1af4     1af4        0     1                 $t.16
+    1af5     1af5       44     1                 r_sci_uart_baud_set
+    1b38     1b38      244     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_SCI_UART_BaudCalculate)
+    1b38     1b38        0     1                 $t.17
+    1b39     1b39      244     1                 R_SCI_UART_BaudCalculate
+    1d7c     1d7c       50     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_FSP_SystemClockHzGet)
+    1d7c     1d7c        0     1                 $t.18
+    1d7d     1d7d       50     1                 R_FSP_SystemClockHzGet
+    1dcc     1dcc       c8     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.sci_uart_txi_isr)
+    1dcc     1dcc        0     1                 $t.19
+    1dcd     1dcd       c8     1                 sci_uart_txi_isr
+    1e94     1e94       18     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_FSP_CurrentIrqGet)
+    1e94     1e94        0     1                 $t.20
+    1e95     1e95       18     1                 R_FSP_CurrentIrqGet
+    1eac     1eac       24     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_BSP_IrqStatusClear)
+    1eac     1eac        0     1                 $t.21
+    1ead     1ead       24     1                 R_BSP_IrqStatusClear
+    1ed0     1ed0       16     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_FSP_IsrContextGet)
+    1ed0     1ed0        0     1                 $t.22
+    1ed1     1ed1       16     1                 R_FSP_IsrContextGet
+    1ee8     1ee8       7e     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.r_sci_uart_call_callback)
+    1ee8     1ee8        0     1                 $t.23
+    1ee9     1ee9       7e     1                 r_sci_uart_call_callback
+    1f68     1f68       ae     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.sci_uart_rxi_isr)
+    1f68     1f68        0     1                 $t.24
+    1f69     1f69       ae     1                 sci_uart_rxi_isr
+    2018     2018       44     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.sci_uart_tei_isr)
+    2018     2018        0     1                 $t.25
+    2019     2019       44     1                 sci_uart_tei_isr
+    205c     205c       9c     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.sci_uart_eri_isr)
+    205c     205c        0     1                 $t.26
+    205d     205d       9c     1                 sci_uart_eri_isr
+    20f8     20f8       34     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_BSP_IrqClearPending)
+    20f8     20f8        0     1                 $t.27
+    20f9     20f9       34     1                 R_BSP_IrqClearPending
+    212c     212c       24     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_BSP_IrqEnableNoClear)
+    212c     212c        0     1                 $t.28
+    212d     212d       24     1                 R_BSP_IrqEnableNoClear
+    2150     2150       2a     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.r_sci_irq_cfg)
+    2150     2150        0     1                 $t.29
+    2151     2151       2a     1                 r_sci_irq_cfg
+    217c     217c       28     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_BSP_IrqCfg)
+    217c     217c        0     1                 $t.30
+    217d     217d       28     1                 R_BSP_IrqCfg
+    21a4     21a4       1a     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.text.R_FSP_IsrContextSet)
+    21a4     21a4        0     1                 $t.31
+    21a5     21a5       1a     1                 R_FSP_IsrContextSet
+    21c0     21c0        0     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text)
+    21c0     21c0       26     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_IOPORT_Open)
+    21c0     21c0        0     1                 $t.0
+    21c1     21c1       26     1                 R_IOPORT_Open
+    21e8     21e8       12     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_IOPORT_Close)
+    21e8     21e8        0     1                 $t.1
+    21e9     21e9       12     1                 R_IOPORT_Close
+    21fc     21fc       16     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_IOPORT_PinsCfg)
+    21fc     21fc        0     1                 $t.2
+    21fd     21fd       16     1                 R_IOPORT_PinsCfg
+    2214     2214       3a     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_IOPORT_PinCfg)
+    2214     2214        0     1                 $t.3
+    2215     2215       3a     1                 R_IOPORT_PinCfg
+    2250     2250       58     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_IOPORT_PinEventInputRead)
+    2250     2250        0     1                 $t.4
+    2251     2251       58     1                 R_IOPORT_PinEventInputRead
+    22a8     22a8       20     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_IOPORT_PinEventOutputWrite)
+    22a8     22a8        0     1                 $t.5
+    22a9     22a9       20     1                 R_IOPORT_PinEventOutputWrite
+    22c8     22c8       1c     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_IOPORT_PinRead)
+    22c8     22c8        0     1                 $t.6
+    22c9     22c9       1c     1                 R_IOPORT_PinRead
+    22e4     22e4       72     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_IOPORT_PinWrite)
+    22e4     22e4        0     1                 $t.7
+    22e5     22e5       72     1                 R_IOPORT_PinWrite
+    2358     2358       60     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_IOPORT_PortDirectionSet)
+    2358     2358        0     1                 $t.8
+    2359     2359       60     1                 R_IOPORT_PortDirectionSet
+    23b8     23b8       2c     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_IOPORT_PortEventInputRead)
+    23b8     23b8        0     1                 $t.9
+    23b9     23b9       2c     1                 R_IOPORT_PortEventInputRead
+    23e4     23e4       54     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_IOPORT_PortEventOutputWrite)
+    23e4     23e4        0     1                 $t.10
+    23e5     23e5       54     1                 R_IOPORT_PortEventOutputWrite
+    2438     2438       2a     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_IOPORT_PortRead)
+    2438     2438        0     1                 $t.11
+    2439     2439       2a     1                 R_IOPORT_PortRead
+    2464     2464       54     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_IOPORT_PortWrite)
+    2464     2464        0     1                 $t.12
+    2465     2465       54     1                 R_IOPORT_PortWrite
+    24b8     24b8       58     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.r_ioport_pins_config)
+    24b8     24b8        0     1                 $t.13
+    24b9     24b9       58     1                 r_ioport_pins_config
+    2510     2510      180     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.bsp_vbatt_init)
+    2510     2510        0     1                 $t.14
+    2511     2511      180     1                 bsp_vbatt_init
+    2690     2690       56     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_BSP_PinAccessEnable)
+    2690     2690        0     1                 $t.15
+    2691     2691       56     1                 R_BSP_PinAccessEnable
+    26e8     26e8       66     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.r_ioport_pfs_write)
+    26e8     26e8        0     1                 $t.16
+    26e9     26e9       66     1                 r_ioport_pfs_write
+    2750     2750       66     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_BSP_PinAccessDisable)
+    2750     2750        0     1                 $t.17
+    2751     2751       66     1                 R_BSP_PinAccessDisable
+    27b8     27b8       26     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_BSP_PinRead)
+    27b8     27b8        0     1                 $t.18
+    27b9     27b9       26     1                 R_BSP_PinRead
+    27e0     27e0       68     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.r_ioport_hw_pin_event_output_data_write)
+    27e0     27e0        0     1                 $t.19
+    27e1     27e1       68     1                 r_ioport_hw_pin_event_output_data_write
+    2848     2848        0     4         ./ra/fsp/src/r_adc/r_adc.o:(.text)
+    2848     2848       a2     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_ADC_Open)
+    2848     2848        0     1                 $t.0
+    2849     2849       a2     1                 R_ADC_Open
+    28ec     28ec       2c     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_ADC_ScanCfg)
+    28ec     28ec        0     1                 $t.1
+    28ed     28ed       2c     1                 R_ADC_ScanCfg
+    2918     2918       16     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_ADC_ScanStart)
+    2918     2918        0     1                 $t.2
+    2919     2919       16     1                 R_ADC_ScanStart
+    2930     2930        c     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_ADC_ScanGroupStart)
+    2930     2930        0     1                 $t.3
+    2931     2931        c     1                 R_ADC_ScanGroupStart
+    293c     293c       14     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_ADC_ScanStop)
+    293c     293c        0     1                 $t.4
+    293d     293d       14     1                 R_ADC_ScanStop
+    2950     2950       1c     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_ADC_StatusGet)
+    2950     2950        0     1                 $t.5
+    2951     2951       1c     1                 R_ADC_StatusGet
+    296c     296c       22     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_ADC_Read)
+    296c     296c        0     1                 $t.6
+    296d     296d       22     1                 R_ADC_Read
+    2990     2990       60     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_ADC_Read32)
+    2990     2990        0     1                 $t.7
+    2991     2991       60     1                 R_ADC_Read32
+    29f0     29f0        c     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_ADC_Calibrate)
+    29f0     29f0        0     1                 $t.8
+    29f1     29f1        c     1                 R_ADC_Calibrate
+    29fc     29fc        e     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_ADC_OffsetSet)
+    29fc     29fc        0     1                 $t.9
+    29fd     29fd        e     1                 R_ADC_OffsetSet
+    2a0c     2a0c       26     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_ADC_CallbackSet)
+    2a0c     2a0c        0     1                 $t.10
+    2a0d     2a0d       26     1                 R_ADC_CallbackSet
+    2a34     2a34       94     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_ADC_Close)
+    2a34     2a34        0     1                 $t.11
+    2a35     2a35       94     1                 R_ADC_Close
+    2ac8     2ac8       cc     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_ADC_InfoGet)
+    2ac8     2ac8        0     1                 $t.12
+    2ac9     2ac9       cc     1                 R_ADC_InfoGet
+    2b94     2b94      138     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.r_adc_open_sub)
+    2b94     2b94        0     1                 $t.13
+    2b95     2b95      138     1                 r_adc_open_sub
+    2ccc     2ccc       28     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.r_adc_irq_enable)
+    2ccc     2ccc        0     1                 $t.14
+    2ccd     2ccd       28     1                 r_adc_irq_enable
+    2cf4     2cf4      1b4     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.r_adc_scan_cfg)
+    2cf4     2cf4        0     1                 $t.15
+    2cf5     2cf5      1b4     1                 r_adc_scan_cfg
+    2ea8     2ea8       24     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_ADC_SampleStateCountSet)
+    2ea8     2ea8        0     1                 $t.16
+    2ea9     2ea9       24     1                 R_ADC_SampleStateCountSet
+    2ecc     2ecc       30     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.r_adc_lowest_channel_get)
+    2ecc     2ecc        0     1                 $t.17
+    2ecd     2ecd       30     1                 r_adc_lowest_channel_get
+    2efc     2efc       24     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.r_adc_irq_disable)
+    2efc     2efc        0     1                 $t.18
+    2efd     2efd       24     1                 r_adc_irq_disable
+    2f20     2f20        c     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.adc_scan_end_isr)
+    2f20     2f20        0     1                 $t.19
+    2f21     2f21        c     1                 adc_scan_end_isr
+    2f2c     2f2c       48     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.r_adc_scan_end_common_isr)
+    2f2c     2f2c        0     1                 $t.20
+    2f2d     2f2d       48     1                 r_adc_scan_end_common_isr
+    2f74     2f74        c     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.adc_scan_end_b_isr)
+    2f74     2f74        0     1                 $t.21
+    2f75     2f75        c     1                 adc_scan_end_b_isr
+    2f80     2f80      150     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.adc_window_compare_isr)
+    2f80     2f80        0     1                 $t.22
+    2f81     2f81      150     1                 adc_window_compare_isr
+    30d0     30d0       18     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_FSP_CurrentIrqGet)
+    30d0     30d0        0     1                 $t.23
+    30d1     30d1       18     1                 R_FSP_CurrentIrqGet
+    30e8     30e8       16     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_FSP_IsrContextGet)
+    30e8     30e8        0     1                 $t.24
+    30e9     30e9       16     1                 R_FSP_IsrContextGet
+    3100     3100       72     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.r_adc_call_callback)
+    3100     3100        0     1                 $t.25
+    3101     3101       72     1                 r_adc_call_callback
+    3174     3174       24     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_BSP_IrqStatusClear)
+    3174     3174        0     1                 $t.26
+    3175     3175       24     1                 R_BSP_IrqStatusClear
+    3198     3198      10c     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.r_adc_sensor_cfg)
+    3198     3198        0     1                 $t.27
+    3199     3199      10c     1                 r_adc_sensor_cfg
+    32a4     32a4       52     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.r_adc_sensor_sample_state_calculation)
+    32a4     32a4        0     1                 $t.28
+    32a5     32a5       52     1                 r_adc_sensor_sample_state_calculation
+    32f8     32f8       50     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_FSP_SystemClockHzGet)
+    32f8     32f8        0     1                 $t.29
+    32f9     32f9       50     1                 R_FSP_SystemClockHzGet
+    3348     3348       20     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_BSP_IrqCfgEnable)
+    3348     3348        0     1                 $t.30
+    3349     3349       20     1                 R_BSP_IrqCfgEnable
+    3368     3368       28     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_BSP_IrqCfg)
+    3368     3368        0     1                 $t.31
+    3369     3369       28     1                 R_BSP_IrqCfg
+    3390     3390       18     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_BSP_IrqEnable)
+    3390     3390        0     1                 $t.32
+    3391     3391       18     1                 R_BSP_IrqEnable
+    33a8     33a8       1a     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_FSP_IsrContextSet)
+    33a8     33a8        0     1                 $t.33
+    33a9     33a9       1a     1                 R_FSP_IsrContextSet
+    33c4     33c4       34     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_BSP_IrqClearPending)
+    33c4     33c4        0     1                 $t.34
+    33c5     33c5       34     1                 R_BSP_IrqClearPending
+    33f8     33f8       24     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_BSP_IrqEnableNoClear)
+    33f8     33f8        0     1                 $t.35
+    33f9     33f9       24     1                 R_BSP_IrqEnableNoClear
+    341c     341c       2e     4         ./ra/fsp/src/r_adc/r_adc.o:(.text.R_BSP_IrqDisable)
+    341c     341c        0     1                 $t.36
+    341d     341d       2e     1                 R_BSP_IrqDisable
+    344c     344c        0     4         ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o:(.text)
+    344c     344c        0     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text)
+    344c     344c       90     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.bsp_prv_operating_mode_set)
+    344c     344c        0     1                 $t.0
+    344d     344d       90     1                 bsp_prv_operating_mode_set
+    34dc     34dc       44     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.bsp_prv_operating_mode_opccr_set)
+    34dc     34dc        0     1                 $t.1
+    34dd     34dd       44     1                 bsp_prv_operating_mode_opccr_set
+    3520     3520       32     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.bsp_prv_prepare_pll)
+    3520     3520        0     1                 $t.2
+    3521     3521       32     1                 bsp_prv_prepare_pll
+    3554     3554       3e     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.SystemCoreClockUpdate)
+    3554     3554        0     1                 $t.3
+    3555     3555       3e     1                 SystemCoreClockUpdate
+    3594     3594       18     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.bsp_prv_clock_dividers_set)
+    3594     3594        0     1                 $t.4
+    3595     3595       18     1                 bsp_prv_clock_dividers_set
+    35ac     35ac       d0     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.bsp_prv_clock_set)
+    35ac     35ac        0     1                 $t.5
+    35ad     35ad       d0     1                 bsp_prv_clock_set
+    367c     367c       b8     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.bsp_clock_set_prechange)
+    367c     367c        0     1                 $t.6
+    367d     367d       b8     1                 bsp_clock_set_prechange
+    3734     3734       5e     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.bsp_clock_set_postchange)
+    3734     3734        0     1                 $t.7
+    3735     3735       5e     1                 bsp_clock_set_postchange
+    3794     3794       b8     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.bsp_clock_init)
+    3794     3794        0     1                 $t.8
+    3795     3795       b8     1                 bsp_clock_init
+    384c     384c       40     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.R_BSP_FlashCacheEnable)
+    384c     384c        0     1                 $t.9
+    384d     384d       40     1                 R_BSP_FlashCacheEnable
+    388c     388c       42     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.bsp_clock_freq_var_init)
+    388c     388c        0     1                 $t.10
+    388d     388d       42     1                 bsp_clock_freq_var_init
+    38d0     38d0       7c     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.bsp_prv_sosc_init)
+    38d0     38d0        0     1                 $t.11
+    38d1     38d1       7c     1                 bsp_prv_sosc_init
+    394c     394c       50     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.bsp_prv_clock_set_hard_reset)
+    394c     394c        0     1                 $t.12
+    394d     394d       50     1                 bsp_prv_clock_set_hard_reset
+    399c     399c       16     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.R_BSP_SubClockStabilizeWait)
+    399c     399c        0     1                 $t.13
+    399d     399d       16     1                 R_BSP_SubClockStabilizeWait
+    39b4     39b4        8     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.R_BSP_SubClockStabilizeWaitAfterReset)
+    39b4     39b4        0     1                 $t.14
+    39b5     39b5        8     1                 R_BSP_SubClockStabilizeWaitAfterReset
+    39bc     39bc      1bc     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.R_BSP_OctaclkUpdate)
+    39bc     39bc        0     1                 $t.15
+    39bd     39bd      1bc     1                 R_BSP_OctaclkUpdate
+    3b78     3b78       1a     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.R_BSP_SourceClockHzGet)
+    3b78     3b78        0     1                 $t.16
+    3b79     3b79       1a     1                 R_BSP_SourceClockHzGet
+    3b94     3b94       70     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.R_FSP_ClockDividerGet)
+    3b94     3b94        0     1                 $t.17
+    3b95     3b95       70     1                 R_FSP_ClockDividerGet
+    3c04     3c04       f2     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.R_BSP_Init_RTC)
+    3c04     3c04        0     1                 $t.18
+    3c05     3c05       f2     1                 R_BSP_Init_RTC
+    3cf8     3cf8        0     4         ./ra/fsp/src/bsp/mcu/all/bsp_common.o:(.text)
+    3cf8     3cf8        8     4         ./ra/fsp/src/bsp/mcu/all/bsp_common.o:(.text.bsp_init_internal)
+    3cf8     3cf8        0     1                 $t.0
+    3cf9     3cf9        8     1                 bsp_init_internal
+    3cf9     3cf9        8     1                 bsp_init
+    3d00     3d00       14     4         ./ra/fsp/src/bsp/mcu/all/bsp_common.o:(.text.R_FSP_VersionGet)
+    3d00     3d00        0     1                 $t.1
+    3d01     3d01       14     1                 R_FSP_VersionGet
+    3d14     3d14       10     4         ./ra/fsp/src/bsp/mcu/all/bsp_common.o:(.text.__assert_func)
+    3d14     3d14        0     1                 $t.2
+    3d15     3d15       10     1                 __assert_func
+    3d24     3d24        0     4         ./ra/fsp/src/bsp/mcu/all/bsp_delay.o:(.text)
+    3d24     3d24       ea     4         ./ra/fsp/src/bsp/mcu/all/bsp_delay.o:(.text.R_BSP_SoftwareDelay)
+    3d24     3d24        0     1                 $t.0
+    3d25     3d25       ea     1                 R_BSP_SoftwareDelay
+    3e10     3e10        8     4         ./ra/fsp/src/bsp/mcu/all/bsp_delay.o:(.text.bsp_prv_software_delay_loop)
+    3e10     3e10        0     1                 sw_delay_loop
+    3e10     3e10        0     1                 $t.1
+    3e11     3e11        8     1                 bsp_prv_software_delay_loop
+    3e18     3e18        0     4         ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o:(.text)
+    3e18     3e18       1c     4         ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o:(.text.R_BSP_GroupIrqWrite)
+    3e18     3e18        0     1                 $t.0
+    3e19     3e19       1c     1                 R_BSP_GroupIrqWrite
+    3e34     3e34       68     4         ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o:(.text.NMI_Handler)
+    3e34     3e34        0     1                 $t.1
+    3e35     3e35       68     1                 NMI_Handler
+    3e9c     3e9c       30     4         ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o:(.text.bsp_group_irq_call)
+    3e9c     3e9c        0     1                 $t.2
+    3e9d     3e9d       30     1                 bsp_group_irq_call
+    3ecc     3ecc        0     4         ./ra/fsp/src/bsp/mcu/all/bsp_guard.o:(.text)
+    3ecc     3ecc        0     4         ./ra/fsp/src/bsp/mcu/all/bsp_io.o:(.text)
+    3ecc     3ecc        0     4         ./ra/fsp/src/bsp/mcu/all/bsp_ipc.o:(.text)
+    3ecc     3ecc        0     4         ./ra/fsp/src/bsp/mcu/all/bsp_irq.o:(.text)
+    3ecc     3ecc      11a     4         ./ra/fsp/src/bsp/mcu/all/bsp_irq.o:(.text.bsp_irq_cfg)
+    3ecc     3ecc        0     1                 $t.0
+    3ecd     3ecd      11a     1                 bsp_irq_cfg
+    3fe8     3fe8        0     4         ./ra/fsp/src/bsp/mcu/all/bsp_macl.o:(.text)
+    3fe8     3fe8        0     4         ./ra/fsp/src/bsp/mcu/all/bsp_ospi_b.o:(.text)
+    3fe8     3fe8        0     4         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.text)
+    3fe8     3fe8       86     4         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.text.R_BSP_RegisterProtectEnable)
+    3fe8     3fe8        0     1                 $t.0
+    3fe9     3fe9       86     1                 R_BSP_RegisterProtectEnable
+    4070     4070       72     4         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.text.R_BSP_RegisterProtectDisable)
+    4070     4070        0     1                 $t.1
+    4071     4071       72     1                 R_BSP_RegisterProtectDisable
+    40e4     40e4        0     4         ./ra/fsp/src/bsp/mcu/all/bsp_sbrk.o:(.text)
+    40e4     40e4       74     4         ./ra/fsp/src/bsp/mcu/all/bsp_sbrk.o:(.text.sbrk)
+    40e4     40e4        0     1                 $t.0
+    40e5     40e5       74     1                 sbrk
+    4154     4154        0     1                 $d.1
+    4158     4158        0     4         ./ra/fsp/src/bsp/mcu/all/bsp_sdram.o:(.text)
+    4158     4158        0     4         ./ra/fsp/src/bsp/mcu/all/bsp_security.o:(.text)
+    4158     4158        0     4         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.text)
+    4158     4158       10     4         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.text.Reset_Handler)
+    4158     4158        0     1                 $t.0
+    4159     4159       10     1                 Reset_Handler
+    4168     4168        4     4         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.text.Default_Handler)
+    4168     4168        0     1                 $t.1
+    4169     4169        4     1                 Default_Handler
+    4169     4169        4     1                 HardFault_Handler
+    4169     4169        4     1                 MemManage_Handler
+    4169     4169        4     1                 BusFault_Handler
+    4169     4169        4     1                 UsageFault_Handler
+    4169     4169        4     1                 SecureFault_Handler
+    4169     4169        4     1                 SVC_Handler
+    4169     4169        4     1                 DebugMon_Handler
+    4169     4169        4     1                 PendSV_Handler
+    416c     416c        0     4         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.text)
+    416c     416c      12c     4         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.text.SystemInit)
+    416c     416c        0     1                 $t.0
+    416d     416d      12c     1                 SystemInit
+    4298     4298       28     4         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.text.R_BSP_WarmStart)
+    4298     4298        0     1                 $t.1
+    42c0     42c0       ca     4         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.text.SystemRuntimeInit)
+    42c0     42c0        0     1                 $t.2
+    42c1     42c1       ca     1                 SystemRuntimeInit
+    438c     438c        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_errno_errno.c.o):(.text)
+    438c     438c        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o):(.text)
+    438c     438c       2c     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o):(.text._init_tls)
+    438c     438c        0     1                 $t.0
+    438d     438d       2c     1                 _init_tls
+    43a8     43a8        0     1                 $d.1
+    43b8     43b8        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_tls.c.o):(.text)
+    43b8     43b8       14     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_tls.c.o):(.text._set_tls)
+    43b8     43b8        0     1                 $t.0
+    43b9     43b9       14     1                 _set_tls
+    43c4     43c4        0     1                 $d.1
+    43cc     43cc        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_read_tp.S.o):(.text)
+    43d0     43d0        c    16         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_read_tp.S.o):(.text.__aeabi_read_tp)
+    43d0     43d0        0     1                 $t.0
+    43d1     43d1        0     1                 __aeabi_read_tp
+    43d8     43d8        0     1                 $d.1
+    43dc     43dc        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_printf.c.o):(.text)
+    43dc     43dc       2c     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_printf.c.o):(.text.printf)
+    43dc     43dc        0     1                 $t.0
+    43dd     43dd       2c     1                 printf
+    4404     4404        0     1                 $d.1
+    4408     4408        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.text)
+    4408     4408      9fc     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.text.vfprintf)
+    4408     4408        0     1                 $t.0
+    4409     4409      9fc     1                 vfprintf
+    4409     4409      9fc     1                 __d_vfprintf
+    448a     448a        0     1                 $d.1
+    4494     4494        0     1                 $t.2
+    46b2     46b2        0     1                 $d.3
+    46c0     46c0        0     1                 $t.4
+    4df8     4df8        0     1                 $d.5
+    4e04     4e04      164     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.text.skip_to_arg)
+    4e04     4e04        0     1                 $t.6
+    4e05     4e05      164     1                 skip_to_arg
+    4f64     4f64        0     1                 $d.7
+    4f68     4f68       4c     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.text.__ultoa_invert)
+    4f68     4f68        0     1                 $t.8
+    4f69     4f69       4c     1                 __ultoa_invert
+    4fb4     4fb4        6     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.text.OUTLINED_FUNCTION_0)
+    4fb4     4fb4        0     1                 $t.9
+    4fb5     4fb5        6     1                 OUTLINED_FUNCTION_0
+    4fba     4fba       12     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.text.OUTLINED_FUNCTION_1)
+    4fba     4fba        0     1                 $t.10
+    4fbb     4fbb       12     1                 OUTLINED_FUNCTION_1
+    4fcc     4fcc        8     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.text.OUTLINED_FUNCTION_2)
+    4fcc     4fcc        0     1                 $t.11
+    4fcd     4fcd        8     1                 OUTLINED_FUNCTION_2
+    4fd4     4fd4        8     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.text.OUTLINED_FUNCTION_3)
+    4fd4     4fd4        0     1                 $t.12
+    4fd5     4fd5        8     1                 OUTLINED_FUNCTION_3
+    4fdc     4fdc        8     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.text.OUTLINED_FUNCTION_4)
+    4fdc     4fdc        0     1                 $t.13
+    4fdd     4fdd        8     1                 OUTLINED_FUNCTION_4
+    4fe4     4fe4        8     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.text.OUTLINED_FUNCTION_5)
+    4fe4     4fe4        0     1                 $t.14
+    4fe5     4fe5        8     1                 OUTLINED_FUNCTION_5
+    4fec     4fec        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtox_engine.c.o):(.text)
+    4fec     4fec      138     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtox_engine.c.o):(.text.__dtox_engine)
+    4fec     4fec        0     1                 $t.0
+    4fed     4fed      138     1                 __dtox_engine
+    5120     5120        0     1                 $d.1
+    5124     5124        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_string_strnlen.c.o):(.text)
+    5124     5124       1a     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_string_strnlen.c.o):(.text.strnlen)
+    5124     5124        0     1                 $t.0
+    5125     5125       1a     1                 strnlen
+    5140     5140        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o):(.text)
+    5140     5140      462     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o):(.text.__dtoa_engine)
+    5140     5140        0     1                 $t.0
+    5141     5141      462     1                 __dtoa_engine
+    55a2     55a2       12     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o):(.text.div10)
+    55a2     55a2        0     1                 $t.1
+    55a3     55a3       12     1                 div10
+    55b4     55b4       20     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o):(.text.umulh)
+    55b4     55b4        0     1                 $t.2
+    55b5     55b5       20     1                 umulh
+    55d0     55d0        0     1                 $d.3
+    55d4     55d4      1d8     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o):(.text.mulShiftAll64)
+    55d4     55d4        0     1                 $t.4
+    55d5     55d5      1d8     1                 mulShiftAll64
+    57ac     57ac       30     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o):(.text.decimalLength17)
+    57ac     57ac        0     1                 $t.5
+    57ad     57ad       30     1                 decimalLength17
+    57dc     57dc       10     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o):(.text.OUTLINED_FUNCTION_0)
+    57dc     57dc        0     1                 $t.6
+    57dd     57dd       10     1                 OUTLINED_FUNCTION_0
+    57ec     57ec        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_log10.c.o):(.text)
+    57ec     57ec        c     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_log10.c.o):(.text.__log10Pow2)
+    57ec     57ec        0     1                 $t.0
+    57ed     57ed        c     1                 __log10Pow2
+    57f4     57f4        0     1                 $d.1
+    57f8     57f8        c     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_log10.c.o):(.text.__log10Pow5)
+    57f8     57f8        0     1                 $t.2
+    57f9     57f9        c     1                 __log10Pow5
+    5800     5800        0     1                 $d.3
+    5804     5804        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_pow5bits.c.o):(.text)
+    5804     5804       10     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_pow5bits.c.o):(.text.__pow5bits)
+    5804     5804        0     1                 $t.0
+    5805     5805       10     1                 __pow5bits
+    5810     5810        0     1                 $d.1
+    5814     5814        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.text)
+    5814     5814       3c     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.text.__pow5Factor)
+    5814     5814        0     1                 $t.0
+    5815     5815       3c     1                 __pow5Factor
+    5848     5848        0     1                 $d.1
+    5850     5850       dc     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.text.__double_computePow5)
+    5850     5850        0     1                 $t.2
+    5851     5851       dc     1                 __double_computePow5
+    5920     5920        0     1                 $d.3
+    592c     592c       e8     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.text.__double_computeInvPow5)
+    592c     592c        0     1                 $t.4
+    592d     592d       e8     1                 __double_computeInvPow5
+    5a08     5a08        0     1                 $d.5
+    5a14     5a14       14     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.text.OUTLINED_FUNCTION_0)
+    5a14     5a14        0     1                 $t.6
+    5a15     5a15       14     1                 OUTLINED_FUNCTION_0
+    5a28     5a28       10     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.text.OUTLINED_FUNCTION_1)
+    5a28     5a28        0     1                 $t.7
+    5a29     5a29       10     1                 OUTLINED_FUNCTION_1
+    5a38     5a38       10     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.text.OUTLINED_FUNCTION_2)
+    5a38     5a38        0     1                 $t.8
+    5a39     5a39       10     1                 OUTLINED_FUNCTION_2
+    5a48     5a48        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_umul128.c.o):(.text)
+    5a48     5a48       42     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_umul128.c.o):(.text.__umul128)
+    5a48     5a48        0     1                 $t.0
+    5a49     5a49       42     1                 __umul128
+    5a8a     5a8a       36     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_umul128.c.o):(.text.__shiftright128)
+    5a8a     5a8a        0     1                 $t.1
+    5a8b     5a8b       36     1                 __shiftright128
+    5ac0     5ac0        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(bzero.c.o):(.text)
+    5ac0     5ac0        8     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(bzero.c.o):(.text.bzero)
+    5ac0     5ac0        0     1                 $t.0
+    5ac1     5ac1        8     1                 bzero
+    5ac1     5ac1        8     1                 __aeabi_memclr4
+    5ac1     5ac1        8     1                 __aeabi_memclr8
+    5ac1     5ac1        8     1                 __aeabi_memclr
+    5ac8     5ac8        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memcpy.c.o):(.text)
+    5ac8     5ac8       14     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memcpy.c.o):(.text.memcpy)
+    5ac8     5ac8        0     1                 $t.0
+    5ac9     5ac9       14     1                 memcpy
+    5ac9     5ac9       14     1                 __aeabi_memcpy4
+    5ac9     5ac9       14     1                 __aeabi_memcpy8
+    5ac9     5ac9       14     1                 __aeabi_memcpy
+    5adc     5adc        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memset.c.o):(.text)
+    5adc     5adc        e     2         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memset.c.o):(.text.memset)
+    5adc     5adc        0     1                 $t.0
+    5add     5add        e     1                 memset
+    5aec     5aec        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(ashldi3.c.obj):(.text)
+    5aec     5aec       28     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(ashldi3.c.obj):(.text.__ashldi3)
+    5aec     5aec        0     1                 $t.0
+    5aed     5aed       28     1                 __ashldi3
+    5aed     5aed       28     1                 __aeabi_llsl
+    5b14     5b14        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(divdf3.c.obj):(.text)
+    5b18     5b18      3d0     8         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(divdf3.c.obj):(.text.__divdf3)
+    5b18     5b18        0     1                 $t.0
+    5b19     5b19      3d0     1                 __divdf3
+    5b19     5b19      3d0     1                 __aeabi_ddiv
+    5ee0     5ee0        0     1                 $d.1
+    5ee8     5ee8        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(floatsidf.c.obj):(.text)
+    5ee8     5ee8       68     8         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(floatsidf.c.obj):(.text.__floatsidf)
+    5ee8     5ee8        0     1                 $t.0
+    5ee9     5ee9       68     1                 __floatsidf
+    5ee9     5ee9       68     1                 __aeabi_i2d
+    5f48     5f48        0     1                 $d.1
+    5f50     5f50        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(lshrdi3.c.obj):(.text)
+    5f50     5f50       28     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(lshrdi3.c.obj):(.text.__lshrdi3)
+    5f50     5f50        0     1                 $t.0
+    5f51     5f51       28     1                 __lshrdi3
+    5f51     5f51       28     1                 __aeabi_llsr
+    5f78     5f78        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(muldf3.c.obj):(.text)
+    5f78     5f78      2e0     8         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(muldf3.c.obj):(.text.__muldf3)
+    5f78     5f78        0     1                 $t.0
+    5f79     5f79      2e0     1                 __muldf3
+    5f79     5f79      2e0     1                 __aeabi_dmul
+    6250     6250        0     1                 $d.1
+    6258     6258       14     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(aeabi_ldivmod.S.obj):(.text)
+    6258     6258        0     1                 $t.0
+    6259     6259       14     1                 __aeabi_ldivmod
+    626c     626c        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(divmoddi4.c.obj):(.text)
+    626c     626c       5c     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(divmoddi4.c.obj):(.text.__divmoddi4)
+    626c     626c        0     1                 $t.0
+    626d     626d       5c     1                 __divmoddi4
+    62c8     62c8        0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(udivmoddi4.c.obj):(.text)
+    62c8     62c8      26e     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(udivmoddi4.c.obj):(.text.__udivmoddi4)
+    62c8     62c8        0     1                 $t.0
+    62c9     62c9      26e     1                 __udivmoddi4
+    6538     6538       14     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libclang_rt.builtins.a(aeabi_uldivmod.S.obj):(.text)
+    6538     6538        0     1                 $t.0
+    6539     6539       14     1                 __aeabi_uldivmod
+    654c     654c       f5     1         <internal>:(.rodata.str1.1)
+    6644     6644        4     4         ./src/debug_uart/bsp_debug_uart.o:(.rodata.stdout)
+    6644     6644        4     1                 stdout
+    6648     6648       2c     4         ./ra_gen/common_data.o:(.rodata.g_uart4_cfg_extend)
+    6648     6648       2c     1                 g_uart4_cfg_extend
+    6674     6674       44     4         ./ra_gen/common_data.o:(.rodata.g_uart4_cfg)
+    6674     6674       44     1                 g_uart4_cfg
+    66b8     66b8        c     4         ./ra_gen/common_data.o:(.rodata.g_uart4)
+    66b8     66b8        c     1                 g_uart4
+    66c4     66c4       14     4         ./ra_gen/common_data.o:(.rodata.g_comms_uart0_cfg)
+    66c4     66c4       14     1                 g_comms_uart0_cfg
+    66d8     66d8        c     4         ./ra_gen/common_data.o:(.rodata.g_comms_uart0)
+    66d8     66d8        c     1                 g_comms_uart0
+    66e4     66e4        c     4         ./ra_gen/common_data.o:(.rodata.g_rai_data_collector0_ss_cfg)
+    66e4     66e4        c     1                 g_rai_data_collector0_ss_cfg
+    66f0     66f0        1     1         ./ra_gen/common_data.o:(.rodata.g_rai_data_collector0_df_cfg)
+    66f0     66f0        1     1                 g_rai_data_collector0_df_cfg
+    66f4     66f4       24     4         ./ra_gen/common_data.o:(.rodata.g_rai_data_collector0_cfg)
+    66f4     66f4       24     1                 g_rai_data_collector0_cfg
+    6718     6718        c     4         ./ra_gen/common_data.o:(.rodata.g_rai_data_collector0)
+    6718     6718        c     1                 g_rai_data_collector0
+    6724     6724       14     4         ./ra_gen/common_data.o:(.rodata.g_rai_data_shipper0_cfg)
+    6724     6724       14     1                 g_rai_data_shipper0_cfg
+    6738     6738        c     4         ./ra_gen/common_data.o:(.rodata.g_rai_data_shipper0)
+    6738     6738        c     1                 g_rai_data_shipper0
+    6744     6744        c     4         ./ra_gen/common_data.o:(.rodata.g_ioport)
+    6744     6744        c     1                 g_ioport
+    6750     6750       28     4         ./ra_gen/hal_data.o:(.rodata.g_adc0_cfg_extend)
+    6750     6750       28     1                 g_adc0_cfg_extend
+    6778     6778       30     4         ./ra_gen/hal_data.o:(.rodata.g_adc0_cfg)
+    6778     6778       30     1                 g_adc0_cfg
+    67a8     67a8       18     4         ./ra_gen/hal_data.o:(.rodata.g_adc0_channel_cfg)
+    67a8     67a8       18     1                 g_adc0_channel_cfg
+    67c0     67c0       10     4         ./ra_gen/hal_data.o:(.rodata.g_adc0)
+    67c0     67c0       10     1                 g_adc0
+    67d0     67d0       40     4         ./ra_gen/pin_data.o:(.rodata.g_bsp_pin_cfg_data)
+    67d0     67d0       40     1                 g_bsp_pin_cfg_data
+    6810     6810        c     4         ./ra_gen/pin_data.o:(.rodata.g_bsp_pin_cfg)
+    6810     6810        c     1                 g_bsp_pin_cfg
+    681c     681c       14     4         ./ra_gen/vector_data.o:(.rodata.g_interrupt_event_link_select)
+    681c     681c       14     1                 g_interrupt_event_link_select
+    6830     6830       10     4         ./ra/fsp/src/rm_rai_data_shipper/rm_rai_data_shipper.o:(.rodata.g_ds_on_rai_data_shipper)
+    6830     6830       10     1                 g_ds_on_rai_data_shipper
+    6840     6840       24     4         ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o:(.rodata.g_dc_on_rai_data_collector)
+    6840     6840       24     1                 g_dc_on_rai_data_collector
+    6864     6864       18     4         ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o:(.rodata.g_comms_on_comms_uart)
+    6864     6864       18     1                 g_comms_on_comms_uart
+    687c     687c       2c     4         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.rodata.g_uart_on_sci)
+    687c     687c       2c     1                 g_uart_on_sci
+    68a8     68a8        d     1         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.rodata.g_async_baud)
+    68a8     68a8        d     1                 g_async_baud
+    68b6     68b6       1a     2         ./ra/fsp/src/r_sci_uart/r_sci_uart.o:(.rodata.g_div_coefficient)
+    68b6     68b6       1a     1                 g_div_coefficient
+    68d0     68d0       34     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.rodata.g_ioport_on_ioport)
+    68d0     68d0       34     1                 g_ioport_on_ioport
+    6904     6904        c     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.rodata.g_vbatt_pins_input)
+    6904     6904        c     1                 g_vbatt_pins_input
+    6910     6910       34     4         ./ra/fsp/src/r_adc/r_adc.o:(.rodata.g_adc_on_adc)
+    6910     6910       34     1                 g_adc_on_adc
+    6944     6944       10     4         ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o:(.rodata.nocache_list)
+    6944     6944       10     1                 nocache_list
+    6954     6954       18     4         ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o:(.rodata.g_init_info)
+    6954     6954       18     1                 g_init_info
+    696c     696c       3c     4         ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o:(.rodata.zero_list)
+    696c     696c       3c     1                 zero_list
+    69a8     69a8       90     4         ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o:(.rodata.copy_list)
+    69a8     69a8       90     1                 copy_list
+    6a38     6a38       14     4         ./ra/fsp/src/bsp/mcu/all/bsp_irq.o:(.rodata.g_interrupt_event_link_select)
+    6a4c     6a4c        a     2         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.rodata.g_prcr_masks)
+    6a4c     6a4c        a     1                 g_prcr_masks
+    6a58     6a58      33c     8         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.rodata)
+    6a58     6a58       d0     1                 DOUBLE_POW5_SPLIT2
+    6b28     6b28       d0     1                 DOUBLE_POW5_TABLE
+    6bf8     6bf8       54     1                 POW5_OFFSETS
+    6c50     6c50       f0     1                 DOUBLE_POW5_INV_SPLIT2
+    6d40     6d40       54     1                 POW5_INV_OFFSETS
+    6d94     6d94       4e     4         ./ra/fsp/src/bsp/mcu/all/bsp_common.o:(.version)
+    6d94     6d94        4     1                 g_fsp_version
+    6d98     6d98        6     1                 g_fsp_version_string
+    6d9e     6d9e       44     1                 g_fsp_version_build_string
+    6de2     6de2        0     1         __flash_readonly$$Limit = .
+    6de2     6de2        0     1 __flash_preinit_array$$
+    6de2     6de2        0     1         __preinit_array_start = .
+    6de2     6de2        0     1         __preinit_array_end = .
+    6de4     6de4        4     4 __flash_.got$$
+    6de4     6de4        4     4         <internal>:(.got)
+    6de8     6de8        0     1 __flash_init_array$$
+    6de8     6de8        0     1         __init_array_start = .
+    6de8     6de8        0     1         __init_array_end = .
+    6de8     6de8        0     1 __flash_fini_array$$
+    6de8     6de8        0     1         __fini_array_start = .
+    6de8     6de8        0     1         __fini_array_end = .
+    6de8     6de8        0     1 __flash_arm.exidx$$
+    6de8     6de8        0     1         __exidx_start = .
+    6de8     6de8        0     1         __exidx_end = .
+    8000     8000        0     1 .flash.endof
+    8000     8000        0     1         __ddsc_FLASH_END = .
+    8000     8000        0     1 .flash.flat_nsc
+    8000     8000        0     1         __ddsc_FLASH_NSC = .
+ 100a100  100a100        0     1 .option_setting_ofs0.startof
+ 100a100  100a100        0     1         __ddsc_OPTION_SETTING_OFS0_START = .
+ 100a100  100a100        4     4 __option_setting_ofs0_reg$$
+ 100a100  100a100        0     1         __option_setting_ofs0_reg$$Base = .
+ 100a100  100a100        4     4         ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o:(.option_setting_ofs0)
+ 100a100  100a100        4     1                 g_bsp_cfg_option_setting_ofs0
+ 100a104  100a104        0     1         __option_setting_ofs0_reg$$Limit = .
+ 100a104  100a104        0     1 .option_setting_ofs0.endof
+ 100a104  100a104        0     1         __ddsc_OPTION_SETTING_OFS0_END = .
+ 100a110  100a110        0     1 .option_setting_dualsel.startof
+ 100a110  100a110        0     1         __ddsc_OPTION_SETTING_DUALSEL_START = .
+ 100a110  100a110        0     1 __option_setting_dualsel_reg$$
+ 100a110  100a110        0     1         __option_setting_dualsel_reg$$Base = .
+ 100a110  100a110        0     1         __option_setting_dualsel_reg$$Limit = .
+ 100a110  100a110        0     1 .option_setting_dualsel.endof
+ 100a110  100a110        0     1         __ddsc_OPTION_SETTING_DUALSEL_END = .
+ 100a180  100a180        0     1 .option_setting_ofs1.startof
+ 100a180  100a180        0     1         __ddsc_OPTION_SETTING_OFS1_START = .
+ 100a180  100a180        0     1 __option_setting_ofs1_reg$$
+ 100a180  100a180        0     1         __option_setting_ofs1_reg$$Base = .
+ 100a180  100a180        0     1         __option_setting_ofs1_reg$$Limit = .
+ 100a180  100a180        0     1 .option_setting_ofs1.endof
+ 100a180  100a180        0     1         __ddsc_OPTION_SETTING_OFS1_END = .
+ 100a190  100a190        0     1 .option_setting_banksel.startof
+ 100a190  100a190        0     1         __ddsc_OPTION_SETTING_BANKSEL_START = .
+ 100a190  100a190        0     1 __option_setting_banksel_reg$$
+ 100a190  100a190        0     1         __option_setting_banksel_reg$$Base = .
+ 100a190  100a190        0     1         __option_setting_banksel_reg$$Limit = .
+ 100a190  100a190        0     1 .option_setting_banksel.endof
+ 100a190  100a190        0     1         __ddsc_OPTION_SETTING_BANKSEL_END = .
+ 100a1c0  100a1c0        0     1 .option_setting_bps.startof
+ 100a1c0  100a1c0        0     1         __ddsc_OPTION_SETTING_BPS_START = .
+ 100a1c0  100a1c0        0     1 __option_setting_bps_reg$$
+ 100a1c0  100a1c0        0     1         __option_setting_bps_reg$$Base = .
+ 100a1c0  100a1c0        0     1         __option_setting_bps_reg$$Limit = .
+ 100a1c0  100a1c0        0     1 .option_setting_bps.endof
+ 100a1c0  100a1c0        0     1         __ddsc_OPTION_SETTING_BPS_END = .
+ 100a1e0  100a1e0        0     1 .option_setting_pbps.startof
+ 100a1e0  100a1e0        0     1         __ddsc_OPTION_SETTING_PBPS_START = .
+ 100a1e0  100a1e0        0     1 __option_setting_pbps_reg$$
+ 100a1e0  100a1e0        0     1         __option_setting_pbps_reg$$Base = .
+ 100a1e0  100a1e0        0     1         __option_setting_pbps_reg$$Limit = .
+ 100a1e0  100a1e0        0     1 .option_setting_pbps.endof
+ 100a1e0  100a1e0        0     1         __ddsc_OPTION_SETTING_PBPS_END = .
+ 100a200  100a200        0     1 .option_setting_ofs1_sec.startof
+ 100a200  100a200        0     1         __ddsc_OPTION_SETTING_OFS1_SEC_START = .
+ 100a200  100a200        4     4 __option_setting_ofs1_sec_reg$$
+ 100a200  100a200        0     1         __option_setting_ofs1_sec_reg$$Base = .
+ 100a200  100a200        4     4         ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o:(.option_setting_ofs1_sec)
+ 100a200  100a200        4     1                 g_bsp_cfg_option_setting_ofs1_sec
+ 100a204  100a204        0     1         __option_setting_ofs1_sec_reg$$Limit = .
+ 100a204  100a204        0     1 .option_setting_ofs1_sec.endof
+ 100a204  100a204        0     1         __ddsc_OPTION_SETTING_OFS1_SEC_END = .
+ 100a210  100a210        0     1 .option_setting_banksel_sec.startof
+ 100a210  100a210        0     1         __ddsc_OPTION_SETTING_BANKSEL_SEC_START = .
+ 100a210  100a210        0     1 __option_setting_banksel_sec_reg$$
+ 100a210  100a210        0     1         __option_setting_banksel_sec_reg$$Base = .
+ 100a210  100a210        0     1         __option_setting_banksel_sec_reg$$Limit = .
+ 100a210  100a210        0     1 .option_setting_banksel_sec.endof
+ 100a210  100a210        0     1         __ddsc_OPTION_SETTING_BANKSEL_SEC_END = .
+ 100a240  100a240        0     1 .option_setting_bps_sec.startof
+ 100a240  100a240        0     1         __ddsc_OPTION_SETTING_BPS_SEC_START = .
+ 100a240  100a240        0     1 __option_setting_bps_sec_reg$$
+ 100a240  100a240        0     1         __option_setting_bps_sec_reg$$Base = .
+ 100a240  100a240        0     1         __option_setting_bps_sec_reg$$Limit = .
+ 100a240  100a240        0     1 .option_setting_bps_sec.endof
+ 100a240  100a240        0     1         __ddsc_OPTION_SETTING_BPS_SEC_END = .
+ 100a260  100a260        0     1 .option_setting_pbps_sec.startof
+ 100a260  100a260        0     1         __ddsc_OPTION_SETTING_PBPS_SEC_START = .
+ 100a260  100a260        0     1 __option_setting_pbps_sec_reg$$
+ 100a260  100a260        0     1         __option_setting_pbps_sec_reg$$Base = .
+ 100a260  100a260        0     1         __option_setting_pbps_sec_reg$$Limit = .
+ 100a260  100a260        0     1 .option_setting_pbps_sec.endof
+ 100a260  100a260        0     1         __ddsc_OPTION_SETTING_PBPS_SEC_END = .
+ 100a280  100a280        0     1 .option_setting_ofs1_sel.startof
+ 100a280  100a280        0     1         __ddsc_OPTION_SETTING_OFS1_SEL_START = .
+ 100a280  100a280        4     4 __option_setting_ofs1_sel_reg$$
+ 100a280  100a280        0     1         __option_setting_ofs1_sel_reg$$Base = .
+ 100a280  100a280        4     4         ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o:(.option_setting_ofs1_sel)
+ 100a280  100a280        4     1                 g_bsp_cfg_option_setting_ofs1_sel
+ 100a284  100a284        0     1         __option_setting_ofs1_sel_reg$$Limit = .
+ 100a284  100a284        0     1 .option_setting_ofs1_sel.endof
+ 100a284  100a284        0     1         __ddsc_OPTION_SETTING_OFS1_SEL_END = .
+ 100a290  100a290        0     1 .option_setting_banksel_sel.startof
+ 100a290  100a290        0     1         __ddsc_OPTION_SETTING_BANKSEL_SEL_START = .
+ 100a290  100a290        0     1 __option_setting_banksel_sel_reg$$
+ 100a290  100a290        0     1         __option_setting_banksel_sel_reg$$Base = .
+ 100a290  100a290        0     1         __option_setting_banksel_sel_reg$$Limit = .
+ 100a290  100a290        0     1 .option_setting_banksel_sel.endof
+ 100a290  100a290        0     1         __ddsc_OPTION_SETTING_BANKSEL_SEL_END = .
+ 100a2c0  100a2c0        0     1 .option_setting_bps_sel.startof
+ 100a2c0  100a2c0        0     1         __ddsc_OPTION_SETTING_BPS_SEL_START = .
+ 100a2c0  100a2c0        0     1 __option_setting_bps_sel_reg$$
+ 100a2c0  100a2c0        0     1         __option_setting_bps_sel_reg$$Base = .
+ 100a2c0  100a2c0        0     1         __option_setting_bps_sel_reg$$Limit = .
+ 100a2c0  100a2c0        0     1 .option_setting_bps_sel.endof
+ 100a2c0  100a2c0        0     1         __ddsc_OPTION_SETTING_BPS_SEL_END = .
+ 100a2c0  100a2c0        0     1 PROVIDE ( __tls_base = ADDR ( __ram_tdata$$ ) )
+ 100a2c0  100a2c0        0     1 PROVIDE ( __tdata_source = LOADADDR ( __ram_tdata$$ ) )
+ 100a2c0  100a2c0        0     1 PROVIDE ( __tdata_size = SIZEOF ( __ram_tdata$$ ) )
+ 100a2c0  100a2c0        0     1 PROVIDE ( __tbss_offset = ADDR ( __ram_tbss$$ ) - ADDR ( __ram_tdata$$ ) )
+ 100a2c0  100a2c0        0     1 PROVIDE ( __tbss_size = SIZEOF ( __ram_tbss$$ ) )
+ 100a2c0  100a2c0        0     1 PROVIDE ( __arm32_tls_tcb_offset = 8 )
+       0        0       29     1 .comment
+       0        0       29     1         <internal>:(.comment)
+       0        0       4a     1 .ARM.attributes
+       0        0       4a     1         ./src/led/bsp_led.o:(.ARM.attributes)
+       0        0      b1a     1 .debug_abbrev
+       0        0       2e     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_errno_errno.c.o):(.debug_abbrev)
+      2e       2e       74     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o):(.debug_abbrev)
+      a2       a2       62     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_tls.c.o):(.debug_abbrev)
+     104      104       21     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_read_tp.S.o):(.debug_abbrev)
+     125      125       b2     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_printf.c.o):(.debug_abbrev)
+     1d7      1d7      1d2     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.debug_abbrev)
+     3a9      3a9       be     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtox_engine.c.o):(.debug_abbrev)
+     467      467       87     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_string_strnlen.c.o):(.debug_abbrev)
+     4ee      4ee      21e     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o):(.debug_abbrev)
+     70c      70c       64     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_log10.c.o):(.debug_abbrev)
+     770      770       62     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_pow5bits.c.o):(.debug_abbrev)
+     7d2      7d2       f9     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.debug_abbrev)
+     8cb      8cb       96     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_umul128.c.o):(.debug_abbrev)
+     961      961       94     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(bzero.c.o):(.debug_abbrev)
+     9f5      9f5       a0     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memcpy.c.o):(.debug_abbrev)
+     a95      a95       85     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memset.c.o):(.debug_abbrev)
+       0        0     167e     1 .debug_info
+       0        0       2e     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_errno_errno.c.o):(.debug_info)
+      2e       2e       64     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o):(.debug_info)
+      92       92       60     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_tls.c.o):(.debug_info)
+      f2       f2      131     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_read_tp.S.o):(.debug_info)
+     223      223       84     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_printf.c.o):(.debug_info)
+     2a7      2a7      492     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.debug_info)
+     739      739      132     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtox_engine.c.o):(.debug_info)
+     86b      86b       6e     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_string_strnlen.c.o):(.debug_info)
+     8d9      8d9      76a     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o):(.debug_info)
+    1043     1043       8b     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_log10.c.o):(.debug_info)
+    10ce     10ce       6e     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_pow5bits.c.o):(.debug_info)
+    113c     113c      254     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.debug_info)
+    1390     1390      169     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_umul128.c.o):(.debug_info)
+    14f9     14f9       76     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(bzero.c.o):(.debug_info)
+    156f     156f       97     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memcpy.c.o):(.debug_info)
+    1606     1606       78     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memset.c.o):(.debug_info)
+       0        0      6f0     1 .debug_str_offsets
+       0        0       1c     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_errno_errno.c.o):(.debug_str_offsets)
+      1c       1c       30     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o):(.debug_str_offsets)
+      4c       4c       30     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_tls.c.o):(.debug_str_offsets)
+      7c       7c       3c     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_printf.c.o):(.debug_str_offsets)
+      b8       b8      184     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.debug_str_offsets)
+     23c      23c       80     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtox_engine.c.o):(.debug_str_offsets)
+     2bc      2bc       30     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_string_strnlen.c.o):(.debug_str_offsets)
+     2ec      2ec      1b8     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o):(.debug_str_offsets)
+     4a4      4a4       38     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_log10.c.o):(.debug_str_offsets)
+     4dc      4dc       34     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_pow5bits.c.o):(.debug_str_offsets)
+     510      510       a0     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.debug_str_offsets)
+     5b0      5b0       9c     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_umul128.c.o):(.debug_str_offsets)
+     64c      64c       30     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(bzero.c.o):(.debug_str_offsets)
+     67c      67c       3c     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memcpy.c.o):(.debug_str_offsets)
+     6b8      6b8       38     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memset.c.o):(.debug_str_offsets)
+       0        0      c1c     1 .debug_str
+       0        0      c1c     1         <internal>:(.debug_str)
+       0        0     1a0c     1 .debug_line
+       0        0       43     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_errno_errno.c.o):(.debug_line)
+      43       43       a2     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o):(.debug_line)
+      e5       e5       ad     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_tls.c.o):(.debug_line)
+     192      192       45     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_read_tp.S.o):(.debug_line)
+     1d7      1d7       8a     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_printf.c.o):(.debug_line)
+     261      261      9d6     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.debug_line)
+     c37      c37      19a     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtox_engine.c.o):(.debug_line)
+     dd1      dd1       91     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_string_strnlen.c.o):(.debug_line)
+     e62      e62      5cb     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o):(.debug_line)
+    142d     142d       b3     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_log10.c.o):(.debug_line)
+    14e0     14e0       99     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_pow5bits.c.o):(.debug_line)
+    1579     1579      1dd     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.debug_line)
+    1756     1756       e1     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_umul128.c.o):(.debug_line)
+    1837     1837       a1     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(bzero.c.o):(.debug_line)
+    18d8     18d8       9e     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memcpy.c.o):(.debug_line)
+    1976     1976       96     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memset.c.o):(.debug_line)
+       0        0      6cb     1 .debug_line_str
+       0        0      6cb     1         <internal>:(.debug_line_str)
+       0        0     1e5d     1 .debug_loclists
+       0        0       2a     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o):(.debug_loclists)
+      2a       2a       2a     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_printf.c.o):(.debug_loclists)
+      54       54      bf1     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.debug_loclists)
+     c45      c45      14f     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtox_engine.c.o):(.debug_loclists)
+     d94      d94       25     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_string_strnlen.c.o):(.debug_loclists)
+     db9      db9      b37     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o):(.debug_loclists)
+    18f0     18f0       34     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_log10.c.o):(.debug_loclists)
+    1924     1924       1e     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_pow5bits.c.o):(.debug_loclists)
+    1942     1942      214     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.debug_loclists)
+    1b56     1b56      24f     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_umul128.c.o):(.debug_loclists)
+    1da5     1da5       1b     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(bzero.c.o):(.debug_loclists)
+    1dc0     1dc0       5f     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memcpy.c.o):(.debug_loclists)
+    1e1f     1e1f       3e     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memset.c.o):(.debug_loclists)
+       0        0      16c     1 .debug_addr
+       0        0        c     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o):(.debug_addr)
+       c        c        c     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_tls.c.o):(.debug_addr)
+      18       18        c     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_printf.c.o):(.debug_addr)
+      24       24       48     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.debug_addr)
+      6c       6c       18     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtox_engine.c.o):(.debug_addr)
+      84       84        c     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_string_strnlen.c.o):(.debug_addr)
+      90       90       54     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o):(.debug_addr)
+      e4       e4       10     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_log10.c.o):(.debug_addr)
+      f4       f4        c     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_pow5bits.c.o):(.debug_addr)
+     100      100       34     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.debug_addr)
+     134      134       10     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_umul128.c.o):(.debug_addr)
+     144      144       10     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(bzero.c.o):(.debug_addr)
+     154      154        c     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memcpy.c.o):(.debug_addr)
+     160      160        c     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memset.c.o):(.debug_addr)
+       0        0      4e4     4 .debug_frame
+       0        0       34     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o):(.debug_frame)
+      34       34       24     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_tls.c.o):(.debug_frame)
+      58       58       24     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_read_tp.S.o):(.debug_frame)
+      7c       7c       38     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_printf.c.o):(.debug_frame)
+      b4       b4       f0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.debug_frame)
+     1a4      1a4       40     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtox_engine.c.o):(.debug_frame)
+     1e4      1e4       34     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_string_strnlen.c.o):(.debug_frame)
+     218      218       d8     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o):(.debug_frame)
+     2f0      2f0       34     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_log10.c.o):(.debug_frame)
+     324      324       24     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_pow5bits.c.o):(.debug_frame)
+     348      348       c0     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.debug_frame)
+     408      408       60     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_umul128.c.o):(.debug_frame)
+     468      468       24     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(bzero.c.o):(.debug_frame)
+     48c      48c       34     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memcpy.c.o):(.debug_frame)
+     4c0      4c0       24     4         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memset.c.o):(.debug_frame)
+       0        0       20     1 .debug_aranges
+       0        0       20     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_read_tp.S.o):(.debug_aranges)
+       0        0      1fd     1 .debug_rnglists
+       0        0      141     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o):(.debug_rnglists)
+     141      141       69     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o):(.debug_rnglists)
+     1aa      1aa       17     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_log10.c.o):(.debug_rnglists)
+     1c1      1c1       25     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o):(.debug_rnglists)
+     1e6      1e6       17     1         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_umul128.c.o):(.debug_rnglists)
+       0        0     3230     4 .symtab
+       0        0     3230     4         <internal>:(.symtab)
+       0        0      943     1 .shstrtab
+       0        0      943     1         <internal>:(.shstrtab)
+       0        0     334b     1 .strtab
+       0        0     334b     1         <internal>:(.strtab)
+
+Cross Reference Table
+
+Symbol                                            File
+LED_Init                                          ./src/led/bsp_led.o
+g_ioport                                          ./ra_gen/common_data.o
+                                                  ./src/led/bsp_led.o
+g_ioport_ctrl                                     ./ra_gen/common_data.o
+                                                  ./src/led/bsp_led.o
+                                                  ./src/debug_uart/bsp_debug_uart.o
+                                                  ./src/hal_warmstart.o
+R_IOPORT_Open                                     ./ra/fsp/src/r_ioport/r_ioport.o
+                                                  ./src/led/bsp_led.o
+                                                  ./src/hal_warmstart.o
+Debug_UART4_Init                                  ./src/debug_uart/bsp_debug_uart.o
+g_uart4_ctrl                                      ./ra_gen/common_data.o
+                                                  ./src/debug_uart/bsp_debug_uart.o
+g_uart4_cfg                                       ./ra_gen/common_data.o
+                                                  ./src/debug_uart/bsp_debug_uart.o
+R_SCI_UART_Open                                   ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+                                                  ./src/debug_uart/bsp_debug_uart.o
+__assert_func                                     ./ra/fsp/src/bsp/mcu/all/bsp_common.o
+                                                  ./src/debug_uart/bsp_debug_uart.o
+                                                  ./src/bsp_SysTick/bsp_SysTick.o
+                                                  ./src/adc/bsp_adc.o
+debug_uart4_callback                              ./src/debug_uart/bsp_debug_uart.o
+R_IOPORT_PinWrite                                 ./ra/fsp/src/r_ioport/r_ioport.o
+                                                  ./src/debug_uart/bsp_debug_uart.o
+uart_send_complete_flag                           ./src/debug_uart/bsp_debug_uart.o
+R_SCI_UART_Write                                  ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+                                                  ./src/debug_uart/bsp_debug_uart.o
+stdout                                            ./src/debug_uart/bsp_debug_uart.o
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_printf.c.o)
+SysTick_Init                                      ./src/bsp_SysTick/bsp_SysTick.o
+SystemCoreClock                                   ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+                                                  ./src/bsp_SysTick/bsp_SysTick.o
+                                                  ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+                                                  ./ra/fsp/src/r_adc/r_adc.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_delay.o
+SysTick_Delay                                     ./src/bsp_SysTick/bsp_SysTick.o
+SysTick_Handler                                   ./src/bsp_SysTick/bsp_SysTick.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+adc_callback                                      ./src/adc/bsp_adc.o
+                                                  ./ra_gen/hal_data.o
+scan_complete_flag                                ./src/adc/bsp_adc.o
+ADC_Init                                          ./src/adc/bsp_adc.o
+g_adc0_ctrl                                       ./ra_gen/hal_data.o
+                                                  ./src/adc/bsp_adc.o
+                                                  ./src/hal_entry.o
+g_adc0_cfg                                        ./ra_gen/hal_data.o
+                                                  ./src/adc/bsp_adc.o
+                                                  ./src/hal_entry.o
+R_ADC_Open                                        ./ra/fsp/src/r_adc/r_adc.o
+                                                  ./src/adc/bsp_adc.o
+                                                  ./src/hal_entry.o
+g_adc0_channel_cfg                                ./ra_gen/hal_data.o
+                                                  ./src/adc/bsp_adc.o
+                                                  ./src/hal_entry.o
+R_ADC_ScanCfg                                     ./ra/fsp/src/r_adc/r_adc.o
+                                                  ./src/adc/bsp_adc.o
+                                                  ./src/hal_entry.o
+Read_ADC_Voltage_Value                            ./src/adc/bsp_adc.o
+R_ADC_ScanStart                                   ./ra/fsp/src/r_adc/r_adc.o
+                                                  ./src/adc/bsp_adc.o
+                                                  ./src/hal_entry.o
+printf                                            D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_printf.c.o)
+                                                  ./src/adc/bsp_adc.o
+R_ADC_Read                                        ./ra/fsp/src/r_adc/r_adc.o
+                                                  ./src/adc/bsp_adc.o
+                                                  ./src/hal_entry.o
+hal_entry                                         ./src/hal_entry.o
+                                                  ./ra_gen/main.o
+g_rai_data_shipper0                               ./ra_gen/common_data.o
+                                                  ./src/hal_entry.o
+R_ADC_StatusGet                                   ./ra/fsp/src/r_adc/r_adc.o
+                                                  ./src/hal_entry.o
+adc_raw_value                                     ./src/hal_entry.o
+g_rai_data_collector0                             ./ra_gen/common_data.o
+                                                  ./src/hal_entry.o
+R_BSP_SoftwareDelay                               ./ra/fsp/src/bsp/mcu/all/bsp_delay.o
+                                                  ./src/hal_entry.o
+                                                  ./ra/fsp/src/r_ioport/r_ioport.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+rai_data_collector0_callback                      ./src/hal_entry.o
+                                                  ./ra_gen/common_data.o
+rai_data_collector0_error_callback                ./src/hal_entry.o
+                                                  ./ra_gen/common_data.o
+rai_data_shipper0_callback                        ./src/hal_entry.o
+                                                  ./ra_gen/common_data.o
+R_BSP_WarmStart                                   ./src/hal_warmstart.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+g_bsp_pin_cfg                                     ./ra_gen/pin_data.o
+                                                  ./src/hal_warmstart.o
+                                                  ./ra_gen/common_data.o
+g_common_init                                     ./ra_gen/common_data.o
+                                                  ./ra_gen/hal_data.o
+g_uart4_baud_setting                              ./ra_gen/common_data.o
+g_uart4_cfg_extend                                ./ra_gen/common_data.o
+g_uart4                                           ./ra_gen/common_data.o
+g_uart_on_sci                                     ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+                                                  ./ra_gen/common_data.o
+g_comms_uart0_extended_cfg                        ./ra_gen/common_data.o
+g_comms_uart0_cfg                                 ./ra_gen/common_data.o
+g_comms_uart0_ctrl                                ./ra_gen/common_data.o
+g_comms_uart0                                     ./ra_gen/common_data.o
+g_comms_on_comms_uart                             ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o
+                                                  ./ra_gen/common_data.o
+g_rai_data_collector0_data_feed_channel0_frame_buffer ./ra_gen/common_data.o
+g_rai_data_collector0_frame_buf                   ./ra_gen/common_data.o
+g_rai_data_collector0_frame_buf_hnd               ./ra_gen/common_data.o
+g_rai_data_collector0_extended_cfg                ./ra_gen/common_data.o
+g_rai_data_collector0_ss_cfg                      ./ra_gen/common_data.o
+g_rai_data_collector0_df_cfg                      ./ra_gen/common_data.o
+g_rai_data_collector0_cfg                         ./ra_gen/common_data.o
+g_rai_data_collector0_ctrl                        ./ra_gen/common_data.o
+g_dc_on_rai_data_collector                        ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o
+                                                  ./ra_gen/common_data.o
+g_rai_data_shipper0_cfg                           ./ra_gen/common_data.o
+g_rai_data_shipper0_ctrl                          ./ra_gen/common_data.o
+g_ds_on_rai_data_shipper                          ./ra/fsp/src/rm_rai_data_shipper/rm_rai_data_shipper.o
+                                                  ./ra_gen/common_data.o
+g_ioport_on_ioport                                ./ra/fsp/src/r_ioport/r_ioport.o
+                                                  ./ra_gen/common_data.o
+g_hal_init                                        ./ra_gen/hal_data.o
+g_adc0_cfg_extend                                 ./ra_gen/hal_data.o
+g_adc0                                            ./ra_gen/hal_data.o
+g_adc_on_adc                                      ./ra/fsp/src/r_adc/r_adc.o
+                                                  ./ra_gen/hal_data.o
+main                                              ./ra_gen/main.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+g_bsp_pin_cfg_data                                ./ra_gen/pin_data.o
+g_vector_table                                    ./ra_gen/vector_data.o
+adc_scan_end_isr                                  ./ra/fsp/src/r_adc/r_adc.o
+                                                  ./ra_gen/vector_data.o
+sci_uart_rxi_isr                                  ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+                                                  ./ra_gen/vector_data.o
+sci_uart_txi_isr                                  ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+                                                  ./ra_gen/vector_data.o
+sci_uart_tei_isr                                  ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+                                                  ./ra_gen/vector_data.o
+sci_uart_eri_isr                                  ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+                                                  ./ra_gen/vector_data.o
+g_interrupt_event_link_select                     ./ra_gen/vector_data.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_irq.o
+RM_RAI_DATA_SHIPPER_Open                          ./ra/fsp/src/rm_rai_data_shipper/rm_rai_data_shipper.o
+RM_RAI_DATA_SHIPPER_Read                          ./ra/fsp/src/rm_rai_data_shipper/rm_rai_data_shipper.o
+RM_RAI_DATA_SHIPPER_Write                         ./ra/fsp/src/rm_rai_data_shipper/rm_rai_data_shipper.o
+RM_RAI_DATA_SHIPPER_Close                         ./ra/fsp/src/rm_rai_data_shipper/rm_rai_data_shipper.o
+RM_RAI_DATA_COLLECTOR_Open                        ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o
+RM_RAI_DATA_COLLECTOR_SnapshotChannelRegister     ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o
+RM_RAI_DATA_COLLECTOR_BufferRelease               ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o
+RM_RAI_DATA_COLLECTOR_BufferReset                 ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o
+RM_RAI_DATA_COLLECTOR_SnapshotStart               ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o
+RM_RAI_DATA_COLLECTOR_SnapshotStop                ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o
+RM_RAI_DATA_COLLECTOR_ChannelBufferGet            ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o
+RM_RAI_DATA_COLLECTOR_ChannelWrite                ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o
+__aeabi_memcpy                                    D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memcpy.c.o)
+                                                  ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o
+                                                  ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o)
+RM_RAI_DATA_COLLECTOR_Close                       ./ra/fsp/src/rm_rai_data_collector/rm_rai_data_collector.o
+RM_COMMS_UART_Open                                ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o
+RM_COMMS_UART_Close                               ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o
+RM_COMMS_UART_Read                                ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o
+RM_COMMS_UART_Write                               ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o
+RM_COMMS_UART_WriteRead                           ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o
+RM_COMMS_UART_CallbackSet                         ./ra/fsp/src/rm_comms_uart/rm_comms_uart.o
+R_SCI_UART_Read                                   ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+R_SCI_UART_BaudSet                                ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+R_SCI_UART_InfoGet                                ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+R_SCI_UART_Abort                                  ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+R_SCI_UART_CallbackSet                            ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+R_SCI_UART_Close                                  ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+R_SCI_UART_ReadStop                               ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+R_SCI_UART_ReceiveSuspend                         ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+R_SCI_UART_ReceiveResume                          ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+R_SCI_UART_BaudCalculate                          ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+gp_renesas_isr_context                            ./ra/fsp/src/bsp/mcu/all/bsp_irq.o
+                                                  ./ra/fsp/src/r_sci_uart/r_sci_uart.o
+                                                  ./ra/fsp/src/r_adc/r_adc.o
+R_IOPORT_Close                                    ./ra/fsp/src/r_ioport/r_ioport.o
+R_IOPORT_PinsCfg                                  ./ra/fsp/src/r_ioport/r_ioport.o
+R_IOPORT_PinCfg                                   ./ra/fsp/src/r_ioport/r_ioport.o
+R_IOPORT_PinEventInputRead                        ./ra/fsp/src/r_ioport/r_ioport.o
+R_IOPORT_PinEventOutputWrite                      ./ra/fsp/src/r_ioport/r_ioport.o
+R_IOPORT_PinRead                                  ./ra/fsp/src/r_ioport/r_ioport.o
+R_IOPORT_PortDirectionSet                         ./ra/fsp/src/r_ioport/r_ioport.o
+R_IOPORT_PortEventInputRead                       ./ra/fsp/src/r_ioport/r_ioport.o
+R_IOPORT_PortEventOutputWrite                     ./ra/fsp/src/r_ioport/r_ioport.o
+R_IOPORT_PortRead                                 ./ra/fsp/src/r_ioport/r_ioport.o
+R_IOPORT_PortWrite                                ./ra/fsp/src/r_ioport/r_ioport.o
+R_BSP_RegisterProtectDisable                      ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o
+                                                  ./ra/fsp/src/r_ioport/r_ioport.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_irq.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+R_BSP_RegisterProtectEnable                       ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o
+                                                  ./ra/fsp/src/r_ioport/r_ioport.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_irq.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+g_protect_pfswe_counter                           ./ra/fsp/src/bsp/mcu/all/bsp_io.o
+                                                  ./ra/fsp/src/r_ioport/r_ioport.o
+R_ADC_ScanGroupStart                              ./ra/fsp/src/r_adc/r_adc.o
+R_ADC_ScanStop                                    ./ra/fsp/src/r_adc/r_adc.o
+R_ADC_Read32                                      ./ra/fsp/src/r_adc/r_adc.o
+R_ADC_Calibrate                                   ./ra/fsp/src/r_adc/r_adc.o
+R_ADC_OffsetSet                                   ./ra/fsp/src/r_adc/r_adc.o
+R_ADC_CallbackSet                                 ./ra/fsp/src/r_adc/r_adc.o
+R_ADC_Close                                       ./ra/fsp/src/r_adc/r_adc.o
+R_ADC_InfoGet                                     ./ra/fsp/src/r_adc/r_adc.o
+R_ADC_SampleStateCountSet                         ./ra/fsp/src/r_adc/r_adc.o
+adc_scan_end_b_isr                                ./ra/fsp/src/r_adc/r_adc.o
+adc_window_compare_isr                            ./ra/fsp/src/r_adc/r_adc.o
+__ospi0_cs0_noinit_nocache$$Base                  fsp_gen.lld:236
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ospi0_cs0_zero_nocache$$Limit                   fsp_gen.lld:248
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_noinit_nocache$$Base                        fsp_gen.lld:288
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_zero_nocache$$Limit                         fsp_gen.lld:300
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+g_init_info                                       ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+__ospi0_cs0_zero_nocache$$Base                    fsp_gen.lld:244
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ospi0_cs0_zero$$Base                            fsp_gen.lld:261
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ospi0_cs0_zero$$Limit                           fsp_gen.lld:264
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_zero_nocache$$Base                          fsp_gen.lld:296
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_zero$$Base                                  fsp_gen.lld:316
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_zero$$Limit                                 fsp_gen.lld:320
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_tbss$$Base                                  fsp_gen.lld:334
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_tbss$$Limit                                 fsp_gen.lld:339
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ospi0_cs0_from_qspi_flash$$Base                 fsp_gen.lld:44
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ospi0_cs0_from_qspi_flash$$Limit                fsp_gen.lld:49
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ospi0_cs0_from_qspi_flash$$Load                 fsp_gen.lld:44
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ospi0_cs0_from_ospi0_cs1$$Base                  fsp_gen.lld:107
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ospi0_cs0_from_ospi0_cs1$$Limit                 fsp_gen.lld:112
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ospi0_cs0_from_ospi0_cs1$$Load                  fsp_gen.lld:107
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ospi0_cs0_from_data_flash$$Base                 fsp_gen.lld:159
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ospi0_cs0_from_data_flash$$Limit                fsp_gen.lld:164
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ospi0_cs0_from_data_flash$$Load                 fsp_gen.lld:159
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ospi0_cs0_from_flash$$Base                      fsp_gen.lld:226
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ospi0_cs0_from_flash$$Limit                     fsp_gen.lld:231
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ospi0_cs0_from_flash$$Load                      fsp_gen.lld:226
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_from_qspi_flash$$Base                       fsp_gen.lld:67
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_from_qspi_flash$$Limit                      fsp_gen.lld:72
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_from_qspi_flash$$Load                       fsp_gen.lld:67
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_from_ospi0_cs1$$Base                        fsp_gen.lld:119
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_from_ospi0_cs1$$Limit                       fsp_gen.lld:124
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_from_ospi0_cs1$$Load                        fsp_gen.lld:119
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_from_data_flash$$Base                       fsp_gen.lld:171
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_from_data_flash$$Limit                      fsp_gen.lld:176
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_from_data_flash$$Load                       fsp_gen.lld:171
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_from_flash$$Base                            fsp_gen.lld:276
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_from_flash$$Limit                           fsp_gen.lld:283
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_from_flash$$Load                            fsp_gen.lld:276
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_tdata$$Base                                 fsp_gen.lld:325
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_tdata$$Limit                                fsp_gen.lld:329
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+__ram_tdata$$Load                                 fsp_gen.lld:325
+                                                  ./ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.o
+bsp_prv_operating_mode_set                        ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+bsp_prv_prepare_pll                               ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+SystemCoreClockUpdate                             ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+bsp_prv_clock_dividers_set                        ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+bsp_prv_clock_set                                 ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+bsp_clock_init                                    ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+R_BSP_SubClockStabilizeWaitAfterReset             ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+R_BSP_SubClockStabilizeWait                       ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+R_BSP_OctaclkUpdate                               ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+R_BSP_SourceClockHzGet                            ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+R_BSP_Init_RTC                                    ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+bsp_init_internal                                 ./ra/fsp/src/bsp/mcu/all/bsp_common.o
+R_FSP_VersionGet                                  ./ra/fsp/src/bsp/mcu/all/bsp_common.o
+bsp_init                                          ./ra/fsp/src/bsp/mcu/all/bsp_common.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+bsp_prv_software_delay_loop                       ./ra/fsp/src/bsp/mcu/all/bsp_delay.o
+R_BSP_GroupIrqWrite                               ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o
+g_bsp_group_irq_sources                           ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o
+NMI_Handler                                       ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+bsp_irq_cfg                                       ./ra/fsp/src/bsp/mcu/all/bsp_irq.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+g_protect_counters                                ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o
+sbrk                                              ./ra/fsp/src/bsp/mcu/all/bsp_sbrk.o
+g_heap                                            ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_sbrk.o
+__aeabi_read_tp                                   D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_read_tp.S.o)
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_sbrk.o
+errno                                             D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_errno_errno.c.o)
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_sbrk.o
+Reset_Handler                                     ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+SystemInit                                        ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+Default_Handler                                   ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+g_main_stack                                      ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+__Vectors                                         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+HardFault_Handler                                 ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+MemManage_Handler                                 ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+BusFault_Handler                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+UsageFault_Handler                                ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+SecureFault_Handler                               ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+SVC_Handler                                       ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+DebugMon_Handler                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+PendSV_Handler                                    ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+__tls_base                                        fsp_gen.lld:690
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+_init_tls                                         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o)
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+_set_tls                                          D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_tls.c.o)
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+__init_array_start                                fsp_gen.lld:402
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+__init_array_end                                  fsp_gen.lld:405
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+__aeabi_memclr4                                   D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(bzero.c.o)
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+__aeabi_memcpy4                                   D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memcpy.c.o)
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+__aeabi_memclr                                    D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(bzero.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o)
+__tdata_source                                    fsp_gen.lld:691
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o)
+__tdata_size                                      fsp_gen.lld:692
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o)
+__tbss_offset                                     fsp_gen.lld:693
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o)
+__tbss_size                                       fsp_gen.lld:694
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_inittls.c.o)
+__arm32_tls_tcb_offset                            fsp_gen.lld:695
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_tls.c.o)
+__tls                                             D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_read_tp.S.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_picolib_machine_arm_tls.c.o)
+vfprintf                                          D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_printf.c.o)
+__dtox_engine                                     D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtox_engine.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o)
+__dtoa_engine                                     D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o)
+strnlen                                           D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_string_strnlen.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o)
+__d_vfprintf                                      D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_vfprintf.c.o)
+__log10Pow2                                       D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_log10.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o)
+__pow5bits                                        D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_pow5bits.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o)
+__double_computeInvPow5                           D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o)
+__pow5Factor                                      D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o)
+__log10Pow5                                       D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_log10.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o)
+__double_computePow5                              D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o)
+__umul128                                         D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_umul128.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o)
+__shiftright128                                   D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_umul128.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_dtoa_ryu.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(libc_tinystdio_ryu_table.c.o)
+bzero                                             D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(bzero.c.o)
+memset                                            D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memset.c.o)
+                                                  D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(bzero.c.o)
+__aeabi_memclr8                                   D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(bzero.c.o)
+memcpy                                            D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memcpy.c.o)
+__aeabi_memcpy8                                   D:\Renesas\toolchains\llvm_arm\LLVM-ET-Arm-18.1.3-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti\lib\libc.a(memcpy.c.o)
