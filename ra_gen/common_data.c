@@ -205,7 +205,7 @@ uint8_t g_rai_data_collector0_snapshot_channel7_frame_buffer[G_RAI_DATA_COLLECTO
 #endif
 
 #if 1 > 0
-uint8_t g_rai_data_collector0_data_feed_channel0_frame_buffer[G_RAI_DATA_COLLECTOR0_PING_PONG_BUFFER_LENGTH] BSP_ALIGN_VARIABLE(RAI_DATA_COLLECTOR_PING_PONG_BUFFER_SIZE * ((RAI_DATA_COLLECTOR_DATA_TYPE_UINT8_T != RAI_DATA_COLLECTOR_DATA_TYPE_DOUBLE) ? 2 : 4));
+uint16_t g_rai_data_collector0_data_feed_channel0_frame_buffer[G_RAI_DATA_COLLECTOR0_PING_PONG_BUFFER_LENGTH] BSP_ALIGN_VARIABLE(RAI_DATA_COLLECTOR_PING_PONG_BUFFER_SIZE * ((RAI_DATA_COLLECTOR_DATA_TYPE_UINT16_T != RAI_DATA_COLLECTOR_DATA_TYPE_DOUBLE) ? 2 : 4));
 #endif
 
 #if 1 > 1
@@ -241,7 +241,7 @@ rai_data_collector_frame_buffer_t g_rai_data_collector0_frame_buf[G_RAI_DATA_COL
 
 #if 1 > 0
           { .p_buf = g_rai_data_collector0_data_feed_channel0_frame_buffer, .data_type =
-                    RAI_DATA_COLLECTOR_DATA_TYPE_UINT8_T, },
+                    RAI_DATA_COLLECTOR_DATA_TYPE_UINT16_T, },
 #endif
 #if 1 > 1
     {

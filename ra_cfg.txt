@@ -411,7 +411,7 @@ FSP Configuration
       General: Error Callback: rai_data_collector0_error_callback
       Data Feed Mode: Channels: 1
       Data Feed Mode: Channel 0: Name: dc0_data_feed_ch0
-      Data Feed Mode: Channel 0: Data Type: 8-bit Unsigned
+      Data Feed Mode: Channel 0: Data Type: 16-bit Unsigned
       Data Feed Mode: Channel 1: Name: dc0_data_feed_ch1
       Data Feed Mode: Channel 1: Data Type: 8-bit Unsigned
       Data Feed Mode: Channel 2: Name: dc0_data_feed_ch2
@@ -497,7 +497,7 @@ FSP Configuration
         General: Error Callback: rai_data_collector0_error_callback
         Data Feed Mode: Channels: 1
         Data Feed Mode: Channel 0: Name: dc0_data_feed_ch0
-        Data Feed Mode: Channel 0: Data Type: 8-bit Unsigned
+        Data Feed Mode: Channel 0: Data Type: 16-bit Unsigned
         Data Feed Mode: Channel 1: Name: dc0_data_feed_ch1
         Data Feed Mode: Channel 1: Data Type: 8-bit Unsigned
         Data Feed Mode: Channel 2: Name: dc0_data_feed_ch2

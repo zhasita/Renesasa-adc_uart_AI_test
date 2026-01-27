@@ -318,7 +318,7 @@
       <property id="module.middleware.rai_data_collector.p_error_callback" value="rai_data_collector0_error_callback"/>
       <property id="module.middleware.rai_data_collector.data_feed_mode.channels" value="1"/>
       <property id="module.middleware.rai_data_collector.data_feed_mode.channel0.name" value="dc0_data_feed_ch0"/>
-      <property id="module.middleware.rai_data_collector.data_feed_mode.channel0.type" value="enum.driver.fsp_common.data_type.uint8"/>
+      <property id="module.middleware.rai_data_collector.data_feed_mode.channel0.type" value="enum.driver.fsp_common.data_type.uint16"/>
       <property id="module.middleware.rai_data_collector.data_feed_mode.channel1.name" value="dc0_data_feed_ch1"/>
       <property id="module.middleware.rai_data_collector.data_feed_mode.channel1.type" value="enum.driver.fsp_common.data_type.uint8"/>
       <property id="module.middleware.rai_data_collector.data_feed_mode.channel2.name" value="dc0_data_feed_ch2"/>
